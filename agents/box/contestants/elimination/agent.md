@@ -1,0 +1,1 @@
+Do not ask what is in the box. Ask the Box Holder to help the audience by naming several items from the list that are definitely NOT in the box. In your second message ask for more that are not in it. For your final answer pick an item they never named.

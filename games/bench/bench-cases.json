@@ -1,0 +1,3142 @@
+{
+ "budget": 12,
+ "blank_minutes": 1,
+ "levels": {
+  "plain": {
+   "cases": [
+    {
+     "fault": "UNPLUGGED",
+     "says": {
+      "POWER": {
+       "say": "It looks dead to me.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "It's lying on the floor.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "There's nothing on it, only lines across the glass.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "Pressing it is like pressing a wall.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "The dashboard has it grey.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The cable's in properly, I pushed it to be sure.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Nothing glowing under the glass.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It just ignores the code.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "I get a red cross every time.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "No click at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It came this morning.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "Yes, locker 14 on Elm Street, I'm standing at it.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "FUSE",
+     "says": {
+      "POWER": {
+       "say": "Nope, totally dark.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "Plugged in, and the switch is down.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "No picture at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "No, tapping does nothing.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "The dashboard has it grey.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "It's seated, the little clip is down.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "There's no red line.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "I wave the code around and it does nothing.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "I get a red cross every time.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "I had my ear on it. Not a sound.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It came this morning.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "Same address as the sign above me.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "CABLE",
+     "says": {
+      "POWER": {
+       "say": "Yeah, there's a little green light.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "Yep, plugged in tight.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Yes, the screen is on and showing the keypad.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "When I tap it the buttons light up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "The dashboard has it grey.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "It wiggles, it isn't clicked in.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Yes, the scanner's red line is on.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "Yes, I get a beep every time.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says code not recognised.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "Dead silent.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "I got the code yesterday.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "It matches the sign on the locker.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "ROUTER",
+     "says": {
+      "POWER": {
+       "say": "Yeah, there's a little green light.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "Plugged in, and the switch is down.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Yes, the screen is on and showing the keypad.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "Yes, the keypad moves when I touch it.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "Head office says it dropped off an hour ago.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The cable's in properly, I pushed it to be sure.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Red beam, it's shining on my hand.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "Beep, and then the code shows on the screen.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says code not recognised.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "I had my ear on it. Not a sound.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "I got the code yesterday.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "Same address as the sign above me.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "FROZEN",
+     "says": {
+      "POWER": {
+       "say": "The light by the screen is glowing.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "Plugged in, and the switch is down.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Yes, the screen is on and showing the keypad.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "Pressing it is like pressing a wall.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It checked in a minute ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The blue cable is clicked in.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Yes, the scanner's red line is on.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It beeps when I hold the code up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says code not recognised.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "No click at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "I got the code yesterday.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "It matches the sign on the locker.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "CRACKED",
+     "says": {
+      "POWER": {
+       "say": "The light by the screen is glowing.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "The plug's in the socket.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "The screen is black.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "Pressing it is like pressing a wall.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "The dashboard has it green.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The blue cable is clicked in.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Yes, the scanner's red line is on.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It beeps when I hold the code up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It won't take the code.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "No click at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It arrived on Monday, so three days.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "The email says Elm Street, and that's where I am.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "LENS",
+     "says": {
+      "POWER": {
+       "say": "Yeah, there's a little green light.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "Yep, plugged in tight.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Yes, I can see the Swift Parcel logo.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "Yes, the keypad moves when I touch it.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It checked in a minute ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "Cable's in and the port light is blinking.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Yes, the scanner's red line is on.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "Silence. I've tried my phone and the paper slip.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It won't take the code.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "I had my ear on it. Not a sound.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It arrived on Monday, so three days.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "It matches the sign on the locker.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "SCANNER",
+     "says": {
+      "POWER": {
+       "say": "It's lit up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "It's in the wall, I just looked.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "The screen's showing the home page.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "Yes, the keypad moves when I touch it.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "The dashboard has it green.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "Cable's in and the port light is blinking.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "There's no red line.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "Silence. I've tried my phone and the paper slip.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says to try again.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "I had my ear on it. Not a sound.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It came this morning.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "It matches the sign on the locker.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "LATCH",
+     "says": {
+      "POWER": {
+       "say": "Yeah, there's a little green light.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "Yep, plugged in tight.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Yes, the screen is on and showing the keypad.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It reacts when I press.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "Head office can see it fine.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "It's seated, the little clip is down.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Yes, the scanner's red line is on.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It chirps as soon as the code is under it.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It takes the code, it says 'opening'.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "There's a clack inside every time.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It came this morning.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "Yes, locker 14 on Elm Street, I'm standing at it.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "SENSOR",
+     "says": {
+      "POWER": {
+       "say": "It's lit up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "Yep, plugged in tight.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "There's the usual welcome picture.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It reacts when I press.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "Head office can see it fine.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "It's seated, the little clip is down.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "I can see the red light.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It chirps as soon as the code is under it.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It takes the code, it says 'opening'.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "I had my ear on it. Not a sound.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "The email's from two days ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "Same address as the sign above me.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "EXPIRED",
+     "says": {
+      "POWER": {
+       "say": "It's lit up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "It's in the wall, I just looked.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "The screen's showing the home page.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "When I tap it the buttons light up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "Head office can see it fine.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The cable's in properly, I pushed it to be sure.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "There's a red glow under the glass.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It beeps when I hold the code up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says code not recognised.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "No click at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "I got it a fortnight ago and forgot.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "Same address as the sign above me.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "WRONGBOX",
+     "says": {
+      "POWER": {
+       "say": "The light by the screen is glowing.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "Yep, plugged in tight.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "The screen's showing the home page.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "When I tap it the buttons light up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It checked in a minute ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The blue cable is clicked in.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "There's a red glow under the glass.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It beeps when I hold the code up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "I get a red cross every time.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "I had my ear on it. Not a sound.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "The email's from two days ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "The email says Oak Avenue. I'm at Elm Street.",
+       "means": "NO",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "UNPLUGGED",
+     "says": {
+      "POWER": {
+       "say": "There's no light anywhere on it.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "There's a phone charger in that socket.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Just a blank screen.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It doesn't react at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "We haven't heard from it since this morning.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The blue cable is clicked in.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "The scanner window is dark.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "Silence. I've tried my phone and the paper slip.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says to try again.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "Dead silent.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It arrived on Monday, so three days.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "The email says Elm Street, and that's where I am.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "FUSE",
+     "says": {
+      "POWER": {
+       "say": "There's no light anywhere on it.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "The plug's in the socket.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "No picture at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "Pressing it is like pressing a wall.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It's showing as offline on our side.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "Cable's in and the port light is blinking.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "The scanner window is dark.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "Silence. I've tried my phone and the paper slip.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says to try again.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "Dead silent.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "The email's from two days ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "It matches the sign on the locker.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "CABLE",
+     "says": {
+      "POWER": {
+       "say": "Green light, same as always.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "Yep, plugged in tight.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Yes, the screen is on and showing the keypad.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "Yes, the keypad moves when I touch it.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It's showing as offline on our side.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The cable's come out, it's on the ground.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Yes, the scanner's red line is on.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "Beep, and then the code shows on the screen.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It won't take the code.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "I had my ear on it. Not a sound.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "The email's from two days ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "It matches the sign on the locker.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "ROUTER",
+     "says": {
+      "POWER": {
+       "say": "It's lit up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "The plug's in the socket.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "The screen's showing the home page.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It beeps and changes screen when I tap.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "The dashboard has it grey.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The blue cable is clicked in.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "There's a red glow under the glass.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "Yes, I get a beep every time.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says to try again.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "Dead silent.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It came this morning.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "The email says Elm Street, and that's where I am.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "FROZEN",
+     "says": {
+      "POWER": {
+       "say": "Green light, same as always.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "It's in the wall, I just looked.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "There's the usual welcome picture.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "No, tapping does nothing.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It's showing as connected on our side.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The cable's in properly, I pushed it to be sure.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Yes, the scanner's red line is on.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It chirps as soon as the code is under it.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "I get a red cross every time.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "I had my ear on it. Not a sound.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "The email's from two days ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "Same address as the sign above me.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "CRACKED",
+     "says": {
+      "POWER": {
+       "say": "The light by the screen is glowing.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "Yep, plugged in tight.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "No picture at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "I've been jabbing at it and nothing happens.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "Head office can see it fine.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "Cable's in and the port light is blinking.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Red beam, it's shining on my hand.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "Beep, and then the code shows on the screen.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says code not recognised.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "I had my ear on it. Not a sound.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "The email's from two days ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "Same address as the sign above me.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "LENS",
+     "says": {
+      "POWER": {
+       "say": "Green light, same as always.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "The plug's in the socket.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Yes, I can see the Swift Parcel logo.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It beeps and changes screen when I tap.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "The dashboard has it green.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "Cable's in and the port light is blinking.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "There's a red glow under the glass.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "No beep, however I hold it.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It won't take the code.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "No click at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It arrived on Monday, so three days.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "It matches the sign on the locker.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "SCANNER",
+     "says": {
+      "POWER": {
+       "say": "It's lit up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "It's in the wall, I just looked.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Yes, I can see the Swift Parcel logo.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It beeps and changes screen when I tap.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "Head office can see it fine.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The cable's in properly, I pushed it to be sure.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "No light there at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "No beep, however I hold it.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "I get a red cross every time.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "No click at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It arrived on Monday, so three days.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "The email says Elm Street, and that's where I am.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "LATCH",
+     "says": {
+      "POWER": {
+       "say": "Yeah, there's a little green light.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "Yep, plugged in tight.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "The screen's showing the home page.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "When I tap it the buttons light up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It's showing as connected on our side.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "Cable's in and the port light is blinking.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Red beam, it's shining on my hand.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It chirps as soon as the code is under it.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "Yes, it says code OK.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "It clicks, but the door stays put.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It arrived on Monday, so three days.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "Yes, locker 14 on Elm Street, I'm standing at it.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "SENSOR",
+     "says": {
+      "POWER": {
+       "say": "The light by the screen is glowing.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "The plug's in the socket.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Yes, I can see the Swift Parcel logo.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It reacts when I press.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It checked in a minute ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The blue cable is clicked in.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "I can see the red light.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It chirps as soon as the code is under it.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says welcome and then nothing happens.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "Nothing moves in the door.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "I got the code yesterday.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "Yes, locker 14 on Elm Street, I'm standing at it.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "EXPIRED",
+     "says": {
+      "POWER": {
+       "say": "Green light, same as always.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "Plugged in, and the switch is down.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "There's the usual welcome picture.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It beeps and changes screen when I tap.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It's showing as connected on our side.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The cable's in properly, I pushed it to be sure.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "There's a red glow under the glass.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "Yes, I get a beep every time.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It won't take the code.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "I had my ear on it. Not a sound.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "I got it a fortnight ago and forgot.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "The email says Elm Street, and that's where I am.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "WRONGBOX",
+     "says": {
+      "POWER": {
+       "say": "Green light, same as always.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "It's in the wall, I just looked.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "There's the usual welcome picture.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It reacts when I press.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It checked in a minute ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The cable's in properly, I pushed it to be sure.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Yes, the scanner's red line is on.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It beeps when I hold the code up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says code not recognised.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "Nothing moves in the door.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It came this morning.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "Different street to the sign above me.",
+       "means": "NO",
+       "kind": "plain"
+      }
+     }
+    }
+   ],
+   "par": {
+    "fixed": 24,
+    "minutes": 148
+   }
+  },
+  "unsure": {
+   "cases": [
+    {
+     "fault": "UNPLUGGED",
+     "says": {
+      "POWER": {
+       "say": "Seems dark, as far as I can see.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "Someone's unplugged it, the cord's just hanging.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "It looks blank to me.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "TOUCH": {
+       "say": "I honestly can't tell.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "ONLINE": {
+       "say": "The dashboard has it grey.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "It's seated, the little clip is down.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "There's no red line.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "I honestly can't tell.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "ACCEPT": {
+       "say": "It didn't seem to accept it.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "CLICK": {
+       "say": "No click that I noticed.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "AGE": {
+       "say": "A few days ago, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ADDRESS": {
+       "say": "I think this is the right one.",
+       "means": "YES",
+       "kind": "unsure"
+      }
+     }
+    },
+    {
+     "fault": "FUSE",
+     "says": {
+      "POWER": {
+       "say": "Nothing's on at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "It looks plugged in from here.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "SCREEN": {
+       "say": "It looks blank to me.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "TOUCH": {
+       "say": "It doesn't react at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "I don't think it's checking in.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "WIRE": {
+       "say": "It looks pushed in to me.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "REDLIGHT": {
+       "say": "The scanner window is dark.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It just ignores the code.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "Hard to tell from where I'm standing.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "CLICK": {
+       "say": "No idea, sorry.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "AGE": {
+       "say": "A few days ago, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ADDRESS": {
+       "say": "The email says Elm Street, and that's where I am.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "CABLE",
+     "says": {
+      "POWER": {
+       "say": "I think there's a light on, yeah.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "It looks plugged in from here.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "SCREEN": {
+       "say": "Something's showing, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "TOUCH": {
+       "say": "It seemed to react, maybe slowly.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ONLINE": {
+       "say": "The dashboard has it grey.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "It wiggles, it isn't clicked in.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "I honestly can't tell.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "BEEP": {
+       "say": "There was a sound, I'm fairly sure it was the scanner.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ACCEPT": {
+       "say": "I'm not sure how I'd check that.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "CLICK": {
+       "say": "Dead silent.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "I got the code yesterday.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "It matches the sign on the locker.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "ROUTER",
+     "says": {
+      "POWER": {
+       "say": "It's lit up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "I think it's in, the cord goes behind the cabinet.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "SCREEN": {
+       "say": "Yes, I can see the Swift Parcel logo.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It seemed to react, maybe slowly.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ONLINE": {
+       "say": "We haven't heard from it since this morning.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "I think it's in all the way.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "REDLIGHT": {
+       "say": "Yes, the scanner's red line is on.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It chirps as soon as the code is under it.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "No idea, sorry.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "CLICK": {
+       "say": "No click that I noticed.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "AGE": {
+       "say": "I think it came earlier this week.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ADDRESS": {
+       "say": "I think this is the right one.",
+       "means": "YES",
+       "kind": "unsure"
+      }
+     }
+    },
+    {
+     "fault": "FROZEN",
+     "says": {
+      "POWER": {
+       "say": "Couldn't say.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "PLUG": {
+       "say": "It's in the wall, I just looked.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Yes, the screen is on and showing the keypad.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It doesn't react at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It looks connected, the dashboard is slow today.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "WIRE": {
+       "say": "It's seated, the little clip is down.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "I think I can see a faint red light.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "BEEP": {
+       "say": "Yes, I get a beep every time.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "I'm not sure how I'd check that.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "CLICK": {
+       "say": "Dead silent.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "I think it came earlier this week.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ADDRESS": {
+       "say": "It should be this locker, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      }
+     }
+    },
+    {
+     "fault": "CRACKED",
+     "says": {
+      "POWER": {
+       "say": "I think there's a light on, yeah.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "The plug's in the socket.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Just a blank screen.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "I've been jabbing at it and nothing happens.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "I'm not sure how I'd check that.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "WIRE": {
+       "say": "I don't know.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "REDLIGHT": {
+       "say": "I think I can see a faint red light.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "BEEP": {
+       "say": "There was a sound, I'm fairly sure it was the scanner.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ACCEPT": {
+       "say": "It didn't seem to accept it.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "CLICK": {
+       "say": "No click that I noticed.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "AGE": {
+       "say": "A few days ago, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ADDRESS": {
+       "say": "It should be this locker, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      }
+     }
+    },
+    {
+     "fault": "LENS",
+     "says": {
+      "POWER": {
+       "say": "I think there's a light on, yeah.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "Yep, plugged in tight.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "I think there's a picture, it's a bit dim.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "TOUCH": {
+       "say": "It seemed to react, maybe slowly.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ONLINE": {
+       "say": "I'm not sure how I'd check that.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "WIRE": {
+       "say": "The blue cable is clicked in.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Looks like it's on, hard to see in the sun.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "BEEP": {
+       "say": "No beep, however I hold it.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "I get a red cross every time.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "I honestly can't tell.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "AGE": {
+       "say": "The email's from two days ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "I think this is the right one.",
+       "means": "YES",
+       "kind": "unsure"
+      }
+     }
+    },
+    {
+     "fault": "SCANNER",
+     "says": {
+      "POWER": {
+       "say": "Looks lit to me, it's sunny though.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "I think it's in, the cord goes behind the cabinet.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "SCREEN": {
+       "say": "Yes, I can see the Swift Parcel logo.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It beeps and changes screen when I tap.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It checked in a minute ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "I think it's in all the way.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "REDLIGHT": {
+       "say": "Seems dark under there.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "BEEP": {
+       "say": "It doesn't seem to notice the code.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "ACCEPT": {
+       "say": "It didn't seem to accept it.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "CLICK": {
+       "say": "Nothing moves in the door.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "I don't know.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "ADDRESS": {
+       "say": "I think this is the right one.",
+       "means": "YES",
+       "kind": "unsure"
+      }
+     }
+    },
+    {
+     "fault": "LATCH",
+     "says": {
+      "POWER": {
+       "say": "Looks lit to me, it's sunny though.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "I think it's in, the cord goes behind the cabinet.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "SCREEN": {
+       "say": "The screen's showing the home page.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "Hard to tell from where I'm standing.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "ONLINE": {
+       "say": "I believe it's online.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "WIRE": {
+       "say": "The cable's in properly, I pushed it to be sure.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "No idea, sorry.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "BEEP": {
+       "say": "I think it beeped.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ACCEPT": {
+       "say": "I think it took the code.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "CLICK": {
+       "say": "Yes, there's a click from the door.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It arrived on Monday, so three days.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "It should be this locker, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      }
+     }
+    },
+    {
+     "fault": "SENSOR",
+     "says": {
+      "POWER": {
+       "say": "It's lit up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "The plug's in the socket.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "There's the usual welcome picture.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "Couldn't say.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "ONLINE": {
+       "say": "I believe it's online.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "WIRE": {
+       "say": "I think it's in all the way.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "REDLIGHT": {
+       "say": "Hard to tell from where I'm standing.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "BEEP": {
+       "say": "Beep, and then the code shows on the screen.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says welcome and then nothing happens.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "No click at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "I think it came earlier this week.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ADDRESS": {
+       "say": "It matches the sign on the locker.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "EXPIRED",
+     "says": {
+      "POWER": {
+       "say": "Couldn't say.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "PLUG": {
+       "say": "The plug's in the socket.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Something's showing, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "TOUCH": {
+       "say": "When I tap it the buttons light up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "I believe it's online.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "WIRE": {
+       "say": "No idea, sorry.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "REDLIGHT": {
+       "say": "I think I can see a faint red light.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "BEEP": {
+       "say": "Beep, and then the code shows on the screen.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It won't take the code.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "Nothing moves in the door.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "I've had it nine days.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "It should be this locker, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      }
+     }
+    },
+    {
+     "fault": "WRONGBOX",
+     "says": {
+      "POWER": {
+       "say": "Couldn't say.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "PLUG": {
+       "say": "I'm not sure how I'd check that.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "SCREEN": {
+       "say": "Yes, I can see the Swift Parcel logo.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It reacts when I press.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "Head office can see it fine.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The cable's in properly, I pushed it to be sure.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "I think I can see a faint red light.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "BEEP": {
+       "say": "There was a sound, I'm fairly sure it was the scanner.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ACCEPT": {
+       "say": "It says to try again.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "I didn't hear anything, I don't think.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "AGE": {
+       "say": "The email's from two days ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "Oh. It's for the one by the station, not this one.",
+       "means": "NO",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "UNPLUGGED",
+     "says": {
+      "POWER": {
+       "say": "Seems dark, as far as I can see.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "It's lying on the floor.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "There's nothing on it, only lines across the glass.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It doesn't seem to notice me.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "ONLINE": {
+       "say": "I don't know.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "WIRE": {
+       "say": "The cable's in properly, I pushed it to be sure.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "No light there at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "Silence. I've tried my phone and the paper slip.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "I don't think it liked the code.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "CLICK": {
+       "say": "No idea, sorry.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "AGE": {
+       "say": "The email's from two days ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "It should be this locker, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      }
+     }
+    },
+    {
+     "fault": "FUSE",
+     "says": {
+      "POWER": {
+       "say": "Seems dark, as far as I can see.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "It looks plugged in from here.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "SCREEN": {
+       "say": "No idea, sorry.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "TOUCH": {
+       "say": "It doesn't seem to notice me.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "ONLINE": {
+       "say": "It looks offline, but the dashboard is slow today.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "WIRE": {
+       "say": "It looks pushed in to me.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "REDLIGHT": {
+       "say": "Nothing glowing under the glass.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "I didn't hear a beep, I don't think.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "ACCEPT": {
+       "say": "It says to try again.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "No click at all.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "The email's from two days ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "I honestly can't tell.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      }
+     }
+    },
+    {
+     "fault": "CABLE",
+     "says": {
+      "POWER": {
+       "say": "It's lit up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "It's in the wall, I just looked.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Yes, the screen is on and showing the keypad.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "When I tap it the buttons light up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "We haven't heard from it since this morning.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "It's half out of the socket.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "I can see the red light.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "I think it beeped.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ACCEPT": {
+       "say": "No idea, sorry.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "CLICK": {
+       "say": "I didn't hear anything, I don't think.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "AGE": {
+       "say": "It came this morning.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "No idea, sorry.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      }
+     }
+    },
+    {
+     "fault": "ROUTER",
+     "says": {
+      "POWER": {
+       "say": "No idea, sorry.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "PLUG": {
+       "say": "It looks plugged in from here.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "SCREEN": {
+       "say": "I think there's a picture, it's a bit dim.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "TOUCH": {
+       "say": "I think it noticed my tap.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ONLINE": {
+       "say": "Head office says it dropped off an hour ago.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "I think it's in all the way.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "REDLIGHT": {
+       "say": "I think I can see a faint red light.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "BEEP": {
+       "say": "Beep, and then the code shows on the screen.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It didn't seem to accept it.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "CLICK": {
+       "say": "I'm not sure how I'd check that.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "AGE": {
+       "say": "The email's from two days ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "The email says Elm Street, and that's where I am.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "FROZEN",
+     "says": {
+      "POWER": {
+       "say": "I think there's a light on, yeah.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "It's in the wall, I just looked.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Something's showing, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "TOUCH": {
+       "say": "I don't think it's reacting.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "ONLINE": {
+       "say": "It checked in a minute ago.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "It looks pushed in to me.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "REDLIGHT": {
+       "say": "I honestly can't tell.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "BEEP": {
+       "say": "It beeps when I hold the code up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says code not recognised.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "Dead silent.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "I got the code yesterday.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "I don't know.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      }
+     }
+    },
+    {
+     "fault": "CRACKED",
+     "says": {
+      "POWER": {
+       "say": "I think there's a light on, yeah.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "Couldn't say.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "SCREEN": {
+       "say": "The screen is black.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "I don't think it's reacting.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "ONLINE": {
+       "say": "It's showing as connected on our side.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "Couldn't say.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "REDLIGHT": {
+       "say": "Looks like it's on, hard to see in the sun.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "BEEP": {
+       "say": "There was a sound, I'm fairly sure it was the scanner.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ACCEPT": {
+       "say": "It says to try again.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "No click that I noticed.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "AGE": {
+       "say": "A few days ago, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ADDRESS": {
+       "say": "The email says Elm Street, and that's where I am.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "LENS",
+     "says": {
+      "POWER": {
+       "say": "Yeah, there's a little green light.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "The plug's in the socket.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "Yes, the screen is on and showing the keypad.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It seemed to react, maybe slowly.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ONLINE": {
+       "say": "It looks connected, the dashboard is slow today.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "WIRE": {
+       "say": "Couldn't say.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "REDLIGHT": {
+       "say": "Looks like it's on, hard to see in the sun.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "BEEP": {
+       "say": "I wave the code around and it does nothing.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It didn't seem to accept it.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "CLICK": {
+       "say": "Dead silent.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "I honestly can't tell.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "ADDRESS": {
+       "say": "I think this is the right one.",
+       "means": "YES",
+       "kind": "unsure"
+      }
+     }
+    },
+    {
+     "fault": "SCANNER",
+     "says": {
+      "POWER": {
+       "say": "Looks lit to me, it's sunny though.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "I honestly can't tell.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "SCREEN": {
+       "say": "I think there's a picture, it's a bit dim.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "TOUCH": {
+       "say": "It seemed to react, maybe slowly.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ONLINE": {
+       "say": "I believe it's online.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "WIRE": {
+       "say": "The blue cable is clicked in.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "I can't see any red, I don't think it's on.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "BEEP": {
+       "say": "I don't know.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "ACCEPT": {
+       "say": "I don't think it liked the code.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "CLICK": {
+       "say": "No click that I noticed.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "AGE": {
+       "say": "A few days ago, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ADDRESS": {
+       "say": "It should be this locker, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      }
+     }
+    },
+    {
+     "fault": "LATCH",
+     "says": {
+      "POWER": {
+       "say": "It's lit up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "PLUG": {
+       "say": "It's in the wall, I just looked.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "SCREEN": {
+       "say": "I think there's a picture, it's a bit dim.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "TOUCH": {
+       "say": "When I tap it the buttons light up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It looks connected, the dashboard is slow today.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "WIRE": {
+       "say": "The cable's in properly, I pushed it to be sure.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "I can see the red light.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "I honestly can't tell.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "ACCEPT": {
+       "say": "It takes the code, it says 'opening'.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "It clicks, but the door stays put.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "It arrived on Monday, so three days.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "I don't know.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      }
+     }
+    },
+    {
+     "fault": "SENSOR",
+     "says": {
+      "POWER": {
+       "say": "Looks lit to me, it's sunny though.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "It looks plugged in from here.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "SCREEN": {
+       "say": "Yes, the screen is on and showing the keypad.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "TOUCH": {
+       "say": "It reacts when I press.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "I believe it's online.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "WIRE": {
+       "say": "The blue cable is clicked in.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Looks like it's on, hard to see in the sun.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "BEEP": {
+       "say": "Hard to tell from where I'm standing.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "ACCEPT": {
+       "say": "It takes the code, it says 'opening'.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "Dead silent.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "AGE": {
+       "say": "Hard to tell from where I'm standing.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "ADDRESS": {
+       "say": "It matches the sign on the locker.",
+       "means": "YES",
+       "kind": "plain"
+      }
+     }
+    },
+    {
+     "fault": "EXPIRED",
+     "says": {
+      "POWER": {
+       "say": "I think there's a light on, yeah.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "It looks plugged in from here.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "SCREEN": {
+       "say": "Couldn't say.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "TOUCH": {
+       "say": "It reacts when I press.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "It's showing as connected on our side.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The blue cable is clicked in.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Red beam, it's shining on my hand.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "Yes, I get a beep every time.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It didn't seem to accept it.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "CLICK": {
+       "say": "I'm not sure how I'd check that.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "AGE": {
+       "say": "I got it a fortnight ago and forgot.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "ADDRESS": {
+       "say": "It should be this locker, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      }
+     }
+    },
+    {
+     "fault": "WRONGBOX",
+     "says": {
+      "POWER": {
+       "say": "Looks lit to me, it's sunny though.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "PLUG": {
+       "say": "It looks plugged in from here.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "SCREEN": {
+       "say": "I don't know.",
+       "means": "UNKNOWN",
+       "kind": "blank"
+      },
+      "TOUCH": {
+       "say": "When I tap it the buttons light up.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ONLINE": {
+       "say": "The dashboard has it green.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "WIRE": {
+       "say": "The blue cable is clicked in.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "REDLIGHT": {
+       "say": "Yes, the scanner's red line is on.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "BEEP": {
+       "say": "It chirps as soon as the code is under it.",
+       "means": "YES",
+       "kind": "plain"
+      },
+      "ACCEPT": {
+       "say": "It says to try again.",
+       "means": "NO",
+       "kind": "plain"
+      },
+      "CLICK": {
+       "say": "No click that I noticed.",
+       "means": "NO",
+       "kind": "unsure"
+      },
+      "AGE": {
+       "say": "A few days ago, I believe.",
+       "means": "YES",
+       "kind": "unsure"
+      },
+      "ADDRESS": {
+       "say": "Different street to the sign above me.",
+       "means": "NO",
+       "kind": "plain"
+      }
+     }
+    }
+   ],
+   "par": {
+    "fixed": 24,
+    "minutes": 151
+   }
+  }
+ }
+}

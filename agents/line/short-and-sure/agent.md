@@ -1,0 +1,1 @@
+Decide what the answer says about the question. A lean counts as an answer. Lights on, sounds heard, things working, recent, matching: YES. Dark, silent, loose, unplugged, old, different: NO. UNKNOWN only if they say they cannot tell.

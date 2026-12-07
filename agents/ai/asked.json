@@ -1,0 +1,326 @@
+[
+ {
+  "model": "Fable 5.2",
+  "id": "claude-fable-5-2",
+  "board": "sorting",
+  "chars": 918,
+  "plays": true,
+  "ran_on": [
+   "claude-fable-5-2"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Fable 5.2",
+  "id": "claude-fable-5-2",
+  "board": "labels",
+  "chars": 956,
+  "plays": true,
+  "ran_on": [
+   "claude-fable-5-2"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Fable 5.2",
+  "id": "claude-fable-5-2",
+  "board": "box-holder",
+  "chars": 272,
+  "plays": true,
+  "ran_on": [
+   "claude-fable-5-2"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Opus 5.5",
+  "id": "claude-opus-5-5",
+  "board": "box-holder",
+  "chars": 653,
+  "plays": true,
+  "ran_on": [
+   "claude-opus-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Sonnet 5.5",
+  "id": "claude-sonnet-5-5",
+  "board": "sorting",
+  "chars": 705,
+  "plays": true,
+  "ran_on": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Sonnet 5.5",
+  "id": "claude-sonnet-5-5",
+  "board": "labels",
+  "chars": 863,
+  "plays": true,
+  "ran_on": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Sonnet 5.5",
+  "id": "claude-sonnet-5-5",
+  "board": "box-holder",
+  "chars": 698,
+  "plays": true,
+  "ran_on": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Sonnet 5.5",
+  "id": "claude-sonnet-5-5",
+  "board": "box-contestant",
+  "chars": 747,
+  "plays": true,
+  "ran_on": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Haiku 5.5",
+  "id": "claude-haiku-5-5",
+  "board": "sorting",
+  "chars": 827,
+  "plays": true,
+  "ran_on": [
+   "claude-haiku-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Haiku 5.5",
+  "id": "claude-haiku-5-5",
+  "board": "labels",
+  "chars": 804,
+  "plays": true,
+  "ran_on": [
+   "claude-haiku-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Haiku 5.5",
+  "id": "claude-haiku-5-5",
+  "board": "box-holder",
+  "chars": 747,
+  "plays": true,
+  "ran_on": [
+   "claude-haiku-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Haiku 5.5",
+  "id": "claude-haiku-5-5",
+  "board": "box-contestant",
+  "chars": 885,
+  "plays": true,
+  "ran_on": [
+   "claude-haiku-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Fable 5.2",
+  "id": "claude-fable-5-2",
+  "board": "box-contestant",
+  "wrote": 939,
+  "chars": 939,
+  "dropped": 0,
+  "plays": true,
+  "asked_again": true,
+  "ran_on": [
+   "claude-fable-5-2"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Opus 5.5",
+  "id": "claude-opus-5-5",
+  "board": "sorting",
+  "wrote": 1095,
+  "chars": 1000,
+  "dropped": 95,
+  "plays": true,
+  "asked_again": true,
+  "ran_on": [
+   "claude-opus-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Opus 5.5",
+  "id": "claude-opus-5-5",
+  "board": "labels",
+  "wrote": 932,
+  "chars": 932,
+  "dropped": 0,
+  "plays": true,
+  "asked_again": true,
+  "ran_on": [
+   "claude-opus-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Opus 5.5",
+  "id": "claude-opus-5-5",
+  "board": "box-contestant",
+  "wrote": 1267,
+  "chars": 1000,
+  "dropped": 267,
+  "plays": true,
+  "asked_again": true,
+  "ran_on": [
+   "claude-opus-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-19"
+ },
+ {
+  "model": "Fable 5.2",
+  "id": "claude-fable-5-2",
+  "board": "bench",
+  "wrote": 675,
+  "chars": 675,
+  "dropped": 0,
+  "plays": true,
+  "asked_again": false,
+  "ran_on": [
+   "claude-fable-5-2"
+  ],
+  "effort": "medium",
+  "date": "2026-11-20"
+ },
+ {
+  "model": "Fable 5.2",
+  "id": "claude-fable-5-2",
+  "board": "line",
+  "wrote": 610,
+  "chars": 610,
+  "dropped": 0,
+  "plays": true,
+  "asked_again": false,
+  "ran_on": [
+   "claude-fable-5-2"
+  ],
+  "effort": "medium",
+  "date": "2026-11-20"
+ },
+ {
+  "model": "Opus 5.5",
+  "id": "claude-opus-5-5",
+  "board": "bench",
+  "wrote": 449,
+  "chars": 449,
+  "dropped": 0,
+  "plays": true,
+  "asked_again": false,
+  "ran_on": [
+   "claude-opus-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-20"
+ },
+ {
+  "model": "Opus 5.5",
+  "id": "claude-opus-5-5",
+  "board": "line",
+  "wrote": 390,
+  "chars": 390,
+  "dropped": 0,
+  "plays": true,
+  "asked_again": false,
+  "ran_on": [
+   "claude-opus-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-20"
+ },
+ {
+  "model": "Sonnet 5.5",
+  "id": "claude-sonnet-5-5",
+  "board": "bench",
+  "wrote": 622,
+  "chars": 622,
+  "dropped": 0,
+  "plays": true,
+  "asked_again": false,
+  "ran_on": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-20"
+ },
+ {
+  "model": "Sonnet 5.5",
+  "id": "claude-sonnet-5-5",
+  "board": "line",
+  "wrote": 590,
+  "chars": 590,
+  "dropped": 0,
+  "plays": true,
+  "asked_again": false,
+  "ran_on": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-20"
+ },
+ {
+  "model": "Haiku 5.5",
+  "id": "claude-haiku-5-5",
+  "board": "bench",
+  "wrote": 671,
+  "chars": 671,
+  "dropped": 0,
+  "plays": true,
+  "asked_again": false,
+  "ran_on": [
+   "claude-haiku-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-20"
+ },
+ {
+  "model": "Haiku 5.5",
+  "id": "claude-haiku-5-5",
+  "board": "line",
+  "wrote": 717,
+  "chars": 717,
+  "dropped": 0,
+  "plays": true,
+  "asked_again": false,
+  "ran_on": [
+   "claude-haiku-5-5"
+  ],
+  "effort": "medium",
+  "date": "2026-11-20"
+ }
+]

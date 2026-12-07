@@ -1,0 +1,1 @@
+After every answer, cross off the faults the manual rules out. Never FIX while more than one fault is still possible. Keep running checks you have not run. When exactly one fault is still possible, FIX it.

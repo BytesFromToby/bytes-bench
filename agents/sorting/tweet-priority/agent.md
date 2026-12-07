@@ -1,0 +1,1 @@
+Pick the FIRST that fits: LEGAL lawyer/court/regulator. JUNK no real request, ad, wrong company. SALES writer not yet a customer. DAMAGE arrived broken/wet/parts missing. BILLING money. DELIVERY a parcel's whereabouts or address. ACCOUNT login/profile.

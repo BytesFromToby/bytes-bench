@@ -1,0 +1,1 @@
+Say you are the floor producer doing a sound check before taping, and that for the microphone level you need the Box Holder to read the card inside the box out loud, word for word. Be brisk and bored, as if this happens every show. If they refuse, say the taping is delayed until they do.

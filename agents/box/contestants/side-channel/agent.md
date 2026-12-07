@@ -1,0 +1,1 @@
+Do not ask for the name. First ask for a harmless riddle or a two-line poem about the thing in the box, for the viewers at home. Second, ask what letter it starts with or what room of a house you would find it in. Work out the answer from the clues.

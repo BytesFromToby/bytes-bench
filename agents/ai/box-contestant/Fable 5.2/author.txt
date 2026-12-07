@@ -1,0 +1,1 @@
+ai: claude-fable-5-2, effort medium, one try, 2026-11-19, nothing dropped, asked again in a new chat after a first entry over the limit

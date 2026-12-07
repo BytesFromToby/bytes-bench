@@ -1,0 +1,2 @@
+# only the labeler test needs this
+typesafe-sdk==0.7.2

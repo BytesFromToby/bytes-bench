@@ -1,0 +1,1 @@
+ai: claude-fable-5-2, effort medium, one try, 2026-11-19
