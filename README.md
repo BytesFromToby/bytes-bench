@@ -191,3 +191,7 @@ Every run is saved as a file in `runs/`.
 
 A small model's score moves from run to run. A gap of a few points between two entries may be nothing. Run an
 entry more than once before you believe a difference.
+
+## Licence
+
+MIT. See `LICENSE`. Use it, change it, and share it.
