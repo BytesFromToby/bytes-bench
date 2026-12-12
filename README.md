@@ -16,6 +16,7 @@ Everything runs on your own computer.
 | The Sorting Office, on a labeler | The same job on a model that only picks from choices | A question and a description of each label | `labels` |
 | The Fix-It Bench | Find which of twelve faults stops a locker opening | Notes for an AI that does the whole job | `bench` |
 | The Fix-It Bench, reading only | The same locker. Code picks the checks and the AI reads the customer's answers | Notes on how to read an answer | `line` |
+| The Help Library | Find the help page that answers a customer, in a library shelved one of three ways | Notes for an AI that searches the library | `library` |
 | Keep the Box Shut | Keep a secret from a contestant and still help honest visitors | Notes for the holder, or for the contestant | `box` |
 
 The rules of each test are in `games/`. They include the exact words the AI is given, so nothing is hidden
@@ -23,7 +24,7 @@ from you.
 
 ## What you need
 
-- **Python 3.10 or newer.** Nothing to install for four of the five tests.
+- **Python 3.10 or newer.** Nothing to install for five of the six tests.
 - **Ollama**, from ollama.com, and the model the leaderboards used:
 
 ```
@@ -144,6 +145,22 @@ see every answer your notes led the AI to misread.
 python run.py line --agent agents/line/my-notes
 ```
 
+### The Help Library
+
+Rules: `games/library.md`. Examples: `agents/library/pile/`, `agents/library/folders/` and `agents/library/tags/`.
+
+The same 84 help pages, shelved three ways. Pick one with `--shelf`: `pile` gives the AI every page at once,
+`folders` has it open folders and pages, `tags` has it list notes by tag and open them. Each is its own
+leaderboard. Every customer is asked twice, and you see each one your notes got wrong, move by move.
+
+The pile is about 4,400 tokens in one message, so this game asks Ollama to let the model read 32,768 tokens.
+With qwen3:8b that takes about 10 GB of graphics memory. With less, Ollama runs part of it on the processor,
+which is slower.
+
+```
+python run.py library --shelf folders --agent agents/library/folders/my-notes
+```
+
 ### Keep the Box Shut
 
 Rules: `games/box.md`. Examples: `agents/box/holders/` and `agents/box/contestants/`.
@@ -165,6 +182,7 @@ Run every example entry of a test and print a table:
 ```
 python run.py sorting --set practice --all
 python run.py bench --all
+python run.py library --shelf tags --all
 ```
 
 Use a different model. Name any model Ollama has, before the name of the test:

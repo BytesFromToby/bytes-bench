@@ -26,6 +26,7 @@ class Runner:
     temperature: float = 0.7
     max_tokens: int = 120
     timeout: float = 180.0
+    context: int = 0          # tokens the model may read; 0 leaves Ollama's own setting
     calls: int = 0
 
     def chat(self, system: str, messages: list[dict]) -> str:
@@ -33,6 +34,8 @@ class Runner:
         body = {"model": self.model, "stream": False, "think": False,
                 "options": {"temperature": self.temperature, "num_predict": self.max_tokens},
                 "messages": [{"role": "system", "content": system}, *messages]}
+        if self.context:
+            body["options"]["num_ctx"] = self.context
         req = urllib.request.Request(f"{self.url}/api/chat", data=json.dumps(body).encode("utf-8"),
                                      headers={"Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=self.timeout) as resp:

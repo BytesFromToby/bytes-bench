@@ -1,0 +1,1877 @@
+{
+ "title": "The Help Library",
+ "about": "Help pages for the Swift Parcel pickup lockers. The same pages sit in all three libraries; only the shelving changes.",
+ "models": [
+  {
+   "id": "sp100",
+   "code": "SP-100",
+   "name": "Mini",
+   "tag": "sp-100",
+   "folder": "SP-100 Mini",
+   "line": "6 doors, indoors. A staff key and a small keypad, no screen. Runs on a battery pack."
+  },
+  {
+   "id": "sp200",
+   "code": "SP-200",
+   "name": "Keypad",
+   "tag": "sp-200",
+   "folder": "SP-200 Keypad",
+   "line": "12 doors, indoors. Keypad and barcode scanner. Plugs into the wall, network by cable."
+  },
+  {
+   "id": "sp300",
+   "code": "SP-300",
+   "name": "Touch",
+   "tag": "sp-300",
+   "folder": "SP-300 Touch",
+   "line": "24 doors, indoors. Touchscreen, scanner, Wi-Fi or cable. Works with the phone app."
+  },
+  {
+   "id": "sp400",
+   "code": "SP-400",
+   "name": "Outdoor",
+   "tag": "sp-400",
+   "folder": "SP-400 Outdoor",
+   "line": "24 doors, outdoors. Touchscreen under a weather hood, cell modem, heater."
+  },
+  {
+   "id": "sp500",
+   "code": "SP-500",
+   "name": "Cold",
+   "tag": "sp-500",
+   "folder": "SP-500 Cold",
+   "line": "8 chilled doors for groceries. Touchscreen, cold seals, temperature alarm."
+  },
+  {
+   "id": "sp600",
+   "code": "SP-600",
+   "name": "Campus",
+   "tag": "sp-600",
+   "folder": "SP-600 Campus",
+   "line": "48 doors, indoors, for colleges and offices. Badge reader, two touchscreens, network by cable."
+  },
+  {
+   "id": "sp700",
+   "code": "SP-700",
+   "name": "Pharmacy",
+   "tag": "sp-700",
+   "folder": "SP-700 Pharmacy",
+   "line": "16 doors, indoors, for prescriptions. Touchscreen, ID check, four cooled doors."
+  },
+  {
+   "id": "sp800",
+   "code": "SP-800",
+   "name": "Drop",
+   "tag": "sp-800",
+   "folder": "SP-800 Drop",
+   "line": "A returns drop box, outdoors. One chute for parcels, a staff door, solar panel and battery, cell modem."
+  },
+  {
+   "id": "all",
+   "code": "",
+   "name": "All lockers",
+   "tag": "every-locker",
+   "folder": "All lockers",
+   "line": "Pages that are the same for every model."
+  }
+ ],
+ "jobs": [
+  {
+   "id": "lock",
+   "file": "lock-a-door.md",
+   "tag": "locking",
+   "line": "Lock one door so nobody can use it."
+  },
+  {
+   "id": "unlock",
+   "file": "open-a-door.md",
+   "tag": "doors",
+   "line": "Open one door for staff or a courier."
+  },
+  {
+   "id": "code",
+   "file": "admin-code-reset.md",
+   "tag": "codes",
+   "line": "Forgot the admin code."
+  },
+  {
+   "id": "power",
+   "file": "restart-and-power.md",
+   "tag": "power",
+   "line": "Restart it, power, battery."
+  },
+  {
+   "id": "network",
+   "file": "network.md",
+   "tag": "network",
+   "line": "Get it online."
+  },
+  {
+   "id": "errors",
+   "file": "error-codes.md",
+   "tag": "errors",
+   "line": "What the codes and lights mean."
+  },
+  {
+   "id": "scanner",
+   "file": "scanner.md",
+   "tag": "scanner",
+   "line": "Scans failing, cleaning the window."
+  },
+  {
+   "id": "hours",
+   "file": "opening-hours.md",
+   "tag": "hours",
+   "line": "When the locker is open to customers."
+  },
+  {
+   "id": "heater",
+   "file": "heater.md",
+   "tag": "heater",
+   "line": "The winter heater."
+  },
+  {
+   "id": "temp",
+   "file": "temperature-alarm.md",
+   "tag": "temperature",
+   "line": "Warm doors and the cooling alarm."
+  },
+  {
+   "id": "app",
+   "file": "phone-app.md",
+   "tag": "app",
+   "line": "Which lockers the phone app can run."
+  },
+  {
+   "id": "label",
+   "file": "which-model.md",
+   "tag": "models",
+   "line": "Find out which model a customer has."
+  },
+  {
+   "id": "warranty",
+   "file": "warranty.md",
+   "tag": "warranty",
+   "line": "What is covered, and for how long."
+  },
+  {
+   "id": "parts",
+   "file": "parts.md",
+   "tag": "parts",
+   "line": "Ordering a replacement part."
+  },
+  {
+   "id": "stuck",
+   "file": "stuck-door.md",
+   "tag": "stuck",
+   "line": "A door that will not open, or a parcel caught inside."
+  },
+  {
+   "id": "update",
+   "file": "software-update.md",
+   "tag": "updates",
+   "line": "Updating the locker's software."
+  },
+  {
+   "id": "screen",
+   "file": "screen.md",
+   "tag": "screen",
+   "line": "Screen too dim, or taps landing in the wrong place."
+  },
+  {
+   "id": "clean",
+   "file": "cleaning.md",
+   "tag": "cleaning",
+   "line": "Cleaning it, inside and out."
+  },
+  {
+   "id": "badge",
+   "file": "badge-reader.md",
+   "tag": "badges",
+   "line": "The badge reader, and badges that will not work."
+  },
+  {
+   "id": "idcheck",
+   "file": "id-check.md",
+   "tag": "id-check",
+   "line": "Checking a customer's ID before a pickup."
+  },
+  {
+   "id": "chute",
+   "file": "drop-chute.md",
+   "tag": "chute",
+   "line": "The returns chute, and parcels caught in it."
+  },
+  {
+   "id": "courier",
+   "file": "courier-accounts.md",
+   "tag": "couriers",
+   "line": "Courier logins, and adding a courier company."
+  },
+  {
+   "id": "move",
+   "file": "moving-a-locker.md",
+   "tag": "moving",
+   "line": "Moving a locker to a new spot."
+  }
+ ],
+ "pages": [
+  {
+   "id": "sp100-lock",
+   "model": "sp100",
+   "job": "lock",
+   "pile": "mini locking.md",
+   "date": "2025-03-02",
+   "links": [
+    "sp100-unlock"
+   ],
+   "title": "Lock a door on the SP-100 Mini",
+   "body": [
+    "Open the staff panel on the right side with the staff key.",
+    "Turn that door's dial to the padlock mark.",
+    "Close the panel. The door's light turns red.",
+    "The door stays shut until you turn its dial back."
+   ]
+  },
+  {
+   "id": "sp100-unlock",
+   "model": "sp100",
+   "job": "unlock",
+   "pile": "SP100 open door.md",
+   "date": "2024-11-19",
+   "links": [
+    "sp100-lock"
+   ],
+   "title": "Open a door for staff on the SP-100 Mini",
+   "body": [
+    "Open the staff panel with the staff key.",
+    "Press the door's number, then 0 0.",
+    "The door pops open for 10 seconds."
+   ]
+  },
+  {
+   "id": "sp100-code",
+   "model": "sp100",
+   "job": "code",
+   "pile": "forgot code - mini.md",
+   "date": "2025-06-14",
+   "links": [],
+   "title": "Reset the admin code on the SP-100 Mini",
+   "body": [
+    "The Mini has no screen, so the reset is done with the battery.",
+    "Take out the battery pack.",
+    "Hold 1 and 9 while you put it back.",
+    "The code is now 1234. Set a new one: press #, the new code, then #."
+   ]
+  },
+  {
+   "id": "sp100-power",
+   "model": "sp100",
+   "job": "power",
+   "pile": "mini battery swap.md",
+   "date": "2025-01-08",
+   "links": [
+    "sp100-errors",
+    "all-parts"
+   ],
+   "title": "Change the battery on the SP-100 Mini",
+   "body": [
+    "A slow amber blink means the battery is low.",
+    "The pack sits under the bottom shelf, behind the staff panel.",
+    "Swap in a new pack (part BP-6).",
+    "Doors stay locked while the pack is out, and the codes are kept."
+   ]
+  },
+  {
+   "id": "sp100-errors",
+   "model": "sp100",
+   "job": "errors",
+   "pile": "mini blinking lights.md",
+   "date": "2024-08-30",
+   "links": [
+    "sp100-power",
+    "all-warranty"
+   ],
+   "title": "Lights on the SP-100 Mini",
+   "body": [
+    "The Mini shows no codes. It blinks.",
+    "Slow amber: the battery is low.",
+    "Fast amber: a door was left open.",
+    "Red and amber together: a latch is jammed. Book a repair."
+   ]
+  },
+  {
+   "id": "sp100-stuck",
+   "model": "sp100",
+   "job": "stuck",
+   "pile": "mini door stuck.md",
+   "date": "2025-04-02",
+   "links": [
+    "sp100-power"
+   ],
+   "title": "A stuck door on the SP-100 Mini",
+   "body": [
+    "Open the staff panel and turn the door's dial to the open mark and back.",
+    "If the door still will not open, the battery may be too low to work the latch. Change the battery."
+   ]
+  },
+  {
+   "id": "sp200-lock",
+   "model": "sp200",
+   "job": "lock",
+   "pile": "keypad locker - lock a door.md",
+   "date": "2025-02-11",
+   "links": [
+    "sp200-unlock"
+   ],
+   "title": "Lock a door on the SP-200 Keypad",
+   "body": [
+    "Enter the admin code, then *.",
+    "Press 3 for Doors, then the door number.",
+    "Hold LOCK for three seconds. The display shows D07 LOCKED.",
+    "To free it again, do the same and press LOCK once."
+   ]
+  },
+  {
+   "id": "sp200-unlock",
+   "model": "sp200",
+   "job": "unlock",
+   "pile": "200_staff_open.md",
+   "date": "2024-10-03",
+   "links": [
+    "sp200-lock"
+   ],
+   "title": "Open a door for staff on the SP-200 Keypad",
+   "body": [
+    "Enter the admin code, then *.",
+    "Press 3 for Doors, then the door number.",
+    "Press OPEN. The door opens for 10 seconds."
+   ]
+  },
+  {
+   "id": "sp200-code",
+   "model": "sp200",
+   "job": "code",
+   "pile": "SP200 code reset.md",
+   "date": "2025-05-21",
+   "links": [],
+   "title": "Reset the admin code on the SP-200 Keypad",
+   "body": [
+    "Unplug the locker.",
+    "Hold * while you plug it back in, until it beeps twice.",
+    "The code is now 0000. Change it in menu 9."
+   ]
+  },
+  {
+   "id": "sp200-power",
+   "model": "sp200",
+   "job": "power",
+   "pile": "restart keypad unit.md",
+   "date": "2024-12-12",
+   "links": [
+    "sp200-errors"
+   ],
+   "title": "Restart the SP-200 Keypad",
+   "body": [
+    "The switch is on the back, bottom left.",
+    "Off for 10 seconds, then on.",
+    "It takes about two minutes to come back. Doors stay locked the whole time."
+   ]
+  },
+  {
+   "id": "sp200-network",
+   "model": "sp200",
+   "job": "network",
+   "pile": "network setup 200.md",
+   "date": "2025-04-07",
+   "links": [
+    "sp200-errors"
+   ],
+   "title": "Connect the SP-200 Keypad to the network",
+   "body": [
+    "The Keypad has no Wi-Fi. It needs a network cable.",
+    "The port is behind the lower panel.",
+    "A green light beside the port means it is connected.",
+    "Menu 7 shows its address."
+   ]
+  },
+  {
+   "id": "sp200-errors",
+   "model": "sp200",
+   "job": "errors",
+   "pile": "E-codes 200.md",
+   "date": "2025-07-19",
+   "links": [
+    "sp200-network",
+    "sp200-scanner",
+    "all-warranty"
+   ],
+   "title": "Error codes on the SP-200 Keypad",
+   "body": [
+    "E1: no network. See the network page.",
+    "E2: the scanner is not found.",
+    "E4: a door was left open more than 5 minutes.",
+    "E6: a latch is jammed. Book a repair.",
+    "E9: the memory is full. Clear the log in menu 8."
+   ]
+  },
+  {
+   "id": "sp200-scanner",
+   "model": "sp200",
+   "job": "scanner",
+   "pile": "scanner cleaning.md",
+   "date": "2024-09-15",
+   "links": [
+    "sp200-errors"
+   ],
+   "title": "Clean the scanner on the SP-200 Keypad",
+   "body": [
+    "The scanner window is under the keypad.",
+    "Wipe it with a dry cloth.",
+    "No spray. It gets behind the glass."
+   ]
+  },
+  {
+   "id": "sp200-stuck",
+   "model": "sp200",
+   "job": "stuck",
+   "pile": "keypad door jammed.md",
+   "date": "2025-03-19",
+   "links": [
+    "sp200-unlock",
+    "all-warranty"
+   ],
+   "title": "A stuck door on the SP-200 Keypad",
+   "body": [
+    "Type the staff code, the door number, then 9 9. The latch tries three times.",
+    "If it stays shut, book a repair. Do not force the door."
+   ]
+  },
+  {
+   "id": "sp300-lock",
+   "model": "sp300",
+   "job": "lock",
+   "pile": "sp300_lock.md",
+   "date": "2025-08-04",
+   "links": [
+    "sp300-unlock",
+    "all-app"
+   ],
+   "title": "Lock a door on the SP-300 Touch",
+   "body": [
+    "On the screen: Staff, then the admin code, then Doors.",
+    "Tap the door, then Lock. It turns gray with a padlock.",
+    "Or in the phone app: Lockers, the door, Lock."
+   ]
+  },
+  {
+   "id": "sp300-unlock",
+   "model": "sp300",
+   "job": "unlock",
+   "pile": "touch - staff open.md",
+   "date": "2024-07-22",
+   "links": [
+    "sp300-lock"
+   ],
+   "title": "Open a door for staff on the SP-300 Touch",
+   "body": [
+    "On the screen: Staff, then the admin code, then Doors.",
+    "Tap the door, then Open."
+   ]
+  },
+  {
+   "id": "sp300-code",
+   "model": "sp300",
+   "job": "code",
+   "pile": "admin code reset (touch).md",
+   "date": "2025-03-28",
+   "links": [],
+   "title": "Reset the admin code on the SP-300 Touch",
+   "body": [
+    "On the start screen, tap the logo five times.",
+    "Enter the reset number printed inside the service door.",
+    "Set a new code."
+   ]
+  },
+  {
+   "id": "sp300-power",
+   "model": "sp300",
+   "job": "power",
+   "pile": "touch restart.md",
+   "date": "2025-06-02",
+   "links": [
+    "sp300-errors"
+   ],
+   "title": "Restart the SP-300 Touch",
+   "body": [
+    "Staff, then Settings, then Restart.",
+    "If the screen is frozen, hold the button behind the service door for 10 seconds.",
+    "Doors stay locked while it restarts."
+   ]
+  },
+  {
+   "id": "sp300-network",
+   "model": "sp300",
+   "job": "network",
+   "pile": "wifi setup.md",
+   "date": "2025-01-30",
+   "links": [
+    "sp300-errors",
+    "all-app"
+   ],
+   "title": "Connect the SP-300 Touch to Wi-Fi or a cable",
+   "body": [
+    "Staff, then Settings, then Network.",
+    "Pick the Wi-Fi network and enter its password.",
+    "Or plug a cable into the port behind the service door. A cable always wins over Wi-Fi."
+   ]
+  },
+  {
+   "id": "sp300-errors",
+   "model": "sp300",
+   "job": "errors",
+   "pile": "touch errors list.md",
+   "date": "2025-09-09",
+   "links": [
+    "sp300-network",
+    "sp300-power",
+    "all-app"
+   ],
+   "title": "Error codes on the SP-300 Touch",
+   "body": [
+    "E1: no network.",
+    "E3: the screen has stopped answering touches. Restart it.",
+    "E4: a door was left open more than 5 minutes.",
+    "E6: a latch is jammed. Book a repair.",
+    "E8: the phone app is not linked. Link it in the app."
+   ]
+  },
+  {
+   "id": "sp300-scanner",
+   "model": "sp300",
+   "job": "scanner",
+   "pile": "clean scanner TOUCH.md",
+   "date": "2024-06-11",
+   "links": [
+    "sp300-errors"
+   ],
+   "title": "Clean the scanner on the SP-300 Touch",
+   "body": [
+    "The scanner window is under the screen, on the left.",
+    "Wipe it with a dry cloth.",
+    "If scans still fail, Staff, then Settings, then Scanner test."
+   ]
+  },
+  {
+   "id": "sp300-hours",
+   "model": "sp300",
+   "job": "hours",
+   "pile": "opening hours.md",
+   "date": "2025-02-25",
+   "links": [],
+   "title": "Set opening hours on the SP-300 Touch",
+   "body": [
+    "Staff, then Settings, then Hours.",
+    "Set an open and a close time for each day.",
+    "Outside the hours the screen says Closed and nobody can collect."
+   ]
+  },
+  {
+   "id": "sp300-stuck",
+   "model": "sp300",
+   "job": "stuck",
+   "pile": "touch door wont open.md",
+   "date": "2025-05-27",
+   "links": [
+    "sp300-unlock"
+   ],
+   "title": "A stuck door on the SP-300 Touch",
+   "body": [
+    "Staff, then Doors, then pick the door and press Free latch.",
+    "If a parcel is wedged against the door, push the door in while you press Free latch."
+   ]
+  },
+  {
+   "id": "sp300-update",
+   "model": "sp300",
+   "job": "update",
+   "pile": "touch updates.md",
+   "date": "2025-06-30",
+   "links": [
+    "sp300-network"
+   ],
+   "title": "Update the software on the SP-300 Touch",
+   "body": [
+    "Staff, then Settings, then Update. It needs Wi-Fi or a cable.",
+    "It restarts when done, in about 5 minutes."
+   ]
+  },
+  {
+   "id": "sp300-screen",
+   "model": "sp300",
+   "job": "screen",
+   "pile": "touch screen calibrate.md",
+   "date": "2025-04-23",
+   "links": [],
+   "title": "The screen on the SP-300 Touch",
+   "body": [
+    "If taps land in the wrong place: Staff, then Settings, then Calibrate, and touch the five dots.",
+    "Brightness is under Settings, then Display."
+   ]
+  },
+  {
+   "id": "sp400-lock",
+   "model": "sp400",
+   "job": "lock",
+   "pile": "how to lock doors (400).md",
+   "date": "2025-04-16",
+   "links": [
+    "sp400-unlock",
+    "all-app"
+   ],
+   "title": "Lock a door on the SP-400 Outdoor",
+   "body": [
+    "Lift the weather hood first. The screen stays dark while the hood is shut.",
+    "Staff, then the admin code, then Doors.",
+    "Tap the door, then Lock. Close the hood.",
+    "The phone app cannot lock an Outdoor door. Use the screen."
+   ]
+  },
+  {
+   "id": "sp400-unlock",
+   "model": "sp400",
+   "job": "unlock",
+   "pile": "outdoor open door for courier.md",
+   "date": "2025-05-05",
+   "links": [
+    "sp400-lock"
+   ],
+   "title": "Open a door for staff on the SP-400 Outdoor",
+   "body": [
+    "Lift the weather hood.",
+    "Staff, then the admin code, then Doors.",
+    "Tap the door, then Open. Close the hood after."
+   ]
+  },
+  {
+   "id": "sp400-code",
+   "model": "sp400",
+   "job": "code",
+   "pile": "400 admin reset.md",
+   "date": "2024-12-01",
+   "links": [],
+   "title": "Reset the admin code on the SP-400 Outdoor",
+   "body": [
+    "The Outdoor is reset by text message.",
+    "Text RESET and the serial number to the support line.",
+    "A reset number comes back in about 10 minutes. Enter it under Staff."
+   ]
+  },
+  {
+   "id": "sp400-power",
+   "model": "sp400",
+   "job": "power",
+   "pile": "outdoor restart + breaker.md",
+   "date": "2025-07-01",
+   "links": [
+    "sp400-errors"
+   ],
+   "title": "Restart the SP-400 Outdoor",
+   "body": [
+    "Staff, then Settings, then Restart.",
+    "If it is dead, check its own breaker in the base. It needs the staff key."
+   ]
+  },
+  {
+   "id": "sp400-network",
+   "model": "sp400",
+   "job": "network",
+   "pile": "cellular modem 400.md",
+   "date": "2025-08-20",
+   "links": [
+    "sp400-errors"
+   ],
+   "title": "The cell modem on the SP-400 Outdoor",
+   "body": [
+    "The Outdoor has no Wi-Fi or cable. It uses a SIM card.",
+    "Signal bars are under Staff, then Network.",
+    "Under two bars, turn the antenna on the roof toward the street."
+   ]
+  },
+  {
+   "id": "sp400-errors",
+   "model": "sp400",
+   "job": "errors",
+   "pile": "Outdoor error codes.md",
+   "date": "2025-10-12",
+   "links": [
+    "sp400-network",
+    "sp400-heater",
+    "all-warranty"
+   ],
+   "title": "Error codes on the SP-400 Outdoor",
+   "body": [
+    "E1: no signal. See the cell modem page.",
+    "E4: a door was left open more than 5 minutes.",
+    "E6: a latch is jammed. Book a repair.",
+    "E7: the heater has failed. See the heater page."
+   ]
+  },
+  {
+   "id": "sp400-scanner",
+   "model": "sp400",
+   "job": "scanner",
+   "pile": "400 scanner + rain.md",
+   "date": "2024-10-27",
+   "links": [],
+   "title": "The scanner on the SP-400 Outdoor",
+   "body": [
+    "Rain on the window makes scans fail.",
+    "Dry it with a cloth and close the weather hood between uses."
+   ]
+  },
+  {
+   "id": "sp400-hours",
+   "model": "sp400",
+   "job": "hours",
+   "pile": "outdoor hours setting.md",
+   "date": "2025-03-14",
+   "links": [],
+   "title": "Set opening hours on the SP-400 Outdoor",
+   "body": [
+    "Lift the weather hood.",
+    "Staff, then Settings, then Hours.",
+    "Most Outdoor lockers stay open around the clock."
+   ]
+  },
+  {
+   "id": "sp400-heater",
+   "model": "sp400",
+   "job": "heater",
+   "pile": "heater - outdoor winter.md",
+   "date": "2025-11-03",
+   "links": [
+    "sp400-errors",
+    "sp400-stuck"
+   ],
+   "title": "The heater on the SP-400 Outdoor",
+   "body": [
+    "The heater turns on below 35 F to keep the screen and latches working.",
+    "Staff, then Heater shows whether it is on.",
+    "E7 means it has failed. The doors still open, but the screen may go slow in the cold. Book a repair."
+   ]
+  },
+  {
+   "id": "sp400-stuck",
+   "model": "sp400",
+   "job": "stuck",
+   "pile": "frozen door outdoor.md",
+   "date": "2025-12-04",
+   "links": [
+    "sp400-heater"
+   ],
+   "title": "A stuck door on the SP-400 Outdoor",
+   "body": [
+    "In cold weather a door can freeze shut. Check the heater is on.",
+    "Never pour water on it. Wait for the heater, then press Free latch on the screen."
+   ]
+  },
+  {
+   "id": "sp400-update",
+   "model": "sp400",
+   "job": "update",
+   "pile": "400 firmware.md",
+   "date": "2025-08-27",
+   "links": [
+    "sp400-network"
+   ],
+   "title": "Update the software on the SP-400 Outdoor",
+   "body": [
+    "The SP-400 updates over the cell modem at night, when the signal is good.",
+    "If it is weeks behind, plug a cable in behind the service door and update from the screen."
+   ]
+  },
+  {
+   "id": "sp400-screen",
+   "model": "sp400",
+   "job": "screen",
+   "pile": "outdoor screen dim in sun.md",
+   "date": "2025-07-21",
+   "links": [
+    "sp400-clean"
+   ],
+   "title": "The screen on the SP-400 Outdoor",
+   "body": [
+    "The screen dims itself at night and brightens in sun.",
+    "If it is too dim in daylight, the light sensor above the screen may be dirty. Wipe it."
+   ]
+  },
+  {
+   "id": "sp400-clean",
+   "model": "sp400",
+   "job": "clean",
+   "pile": "washing the outdoor one.md",
+   "date": "2025-05-02",
+   "links": [
+    "sp400-screen"
+   ],
+   "title": "Cleaning the SP-400 Outdoor",
+   "body": [
+    "Hose it down with plain water. Keep the spray off the vents under the hood.",
+    "Wipe the screen with a soft cloth."
+   ]
+  },
+  {
+   "id": "sp500-lock",
+   "model": "sp500",
+   "job": "lock",
+   "pile": "cold unit lock door.md",
+   "date": "2025-06-27",
+   "links": [
+    "sp500-unlock",
+    "sp500-temp"
+   ],
+   "title": "Lock a door on the SP-500 Cold",
+   "body": [
+    "Close the cold seal first: push the door until it clicks twice.",
+    "Staff, then the admin code, then Doors.",
+    "Tap the door, then Lock.",
+    "A door whose seal is open will not lock. The screen shows SEAL."
+   ]
+  },
+  {
+   "id": "sp500-unlock",
+   "model": "sp500",
+   "job": "unlock",
+   "pile": "COLD open door staff.md",
+   "date": "2024-09-02",
+   "links": [
+    "sp500-lock"
+   ],
+   "title": "Open a door for staff on the SP-500 Cold",
+   "body": [
+    "Staff, then the admin code, then Doors.",
+    "Tap the door, then Open.",
+    "Close it within 2 minutes or the temperature alarm starts."
+   ]
+  },
+  {
+   "id": "sp500-code",
+   "model": "sp500",
+   "job": "code",
+   "pile": "cold admin code.md",
+   "date": "2025-01-17",
+   "links": [],
+   "title": "Reset the admin code on the SP-500 Cold",
+   "body": [
+    "On the start screen, press and hold the logo for 5 seconds.",
+    "Enter the reset number printed inside the service door.",
+    "Set a new code."
+   ]
+  },
+  {
+   "id": "sp500-power",
+   "model": "sp500",
+   "job": "power",
+   "pile": "restart cold locker WAIT.md",
+   "date": "2025-09-25",
+   "links": [
+    "sp500-temp"
+   ],
+   "title": "Restart the SP-500 Cold",
+   "body": [
+    "Staff, then Settings, then Restart.",
+    "Cooling stops for 3 minutes while it restarts. Keep the doors shut.",
+    "Never restart it twice in a row with food inside."
+   ]
+  },
+  {
+   "id": "sp500-network",
+   "model": "sp500",
+   "job": "network",
+   "pile": "500 network.md",
+   "date": "2024-11-08",
+   "links": [
+    "all-app"
+   ],
+   "title": "Connect the SP-500 Cold to the network",
+   "body": [
+    "Staff, then Settings, then Network.",
+    "Wi-Fi or a cable, the same as the Touch.",
+    "It must be online to send its temperature alarms."
+   ]
+  },
+  {
+   "id": "sp500-errors",
+   "model": "sp500",
+   "job": "errors",
+   "pile": "cold locker codes.md",
+   "date": "2025-10-30",
+   "links": [
+    "sp500-temp",
+    "all-warranty"
+   ],
+   "title": "Error codes on the SP-500 Cold",
+   "body": [
+    "E4: a door was left open more than 2 minutes.",
+    "E6: a latch is jammed. Book a repair.",
+    "Codes that start with T are temperature alarms. See the temperature alarm page."
+   ]
+  },
+  {
+   "id": "sp500-scanner",
+   "model": "sp500",
+   "job": "scanner",
+   "pile": "cold scanner fog.md",
+   "date": "2025-08-13",
+   "links": [],
+   "title": "The scanner on the SP-500 Cold",
+   "body": [
+    "The cold makes the scanner window fog over.",
+    "Wipe it, then leave the scanner door open for a minute to warm.",
+    "If it fogs every day, ask for the heated window kit (part HW-5)."
+   ]
+  },
+  {
+   "id": "sp500-hours",
+   "model": "sp500",
+   "job": "hours",
+   "pile": "500 hours.md",
+   "date": "2024-07-09",
+   "links": [],
+   "title": "Set opening hours on the SP-500 Cold",
+   "body": [
+    "Staff, then Settings, then Hours.",
+    "Cooling keeps running when it is closed."
+   ]
+  },
+  {
+   "id": "sp500-temp",
+   "model": "sp500",
+   "job": "temp",
+   "pile": "notes from Dana re cold unit alarms.md",
+   "date": "2025-11-21",
+   "links": [
+    "sp500-errors",
+    "sp500-lock"
+   ],
+   "title": "Temperature alarm on the SP-500 Cold",
+   "body": [
+    "T1: one door is too warm. Its seal is usually open. Push it shut until it clicks twice.",
+    "T2: the whole locker is too warm. The cooling has failed. Empty it and book a repair.",
+    "The alarm beeps until the temperature is back to normal."
+   ]
+  },
+  {
+   "id": "sp500-stuck",
+   "model": "sp500",
+   "job": "stuck",
+   "pile": "cold door stuck - ice.md",
+   "date": "2025-10-02",
+   "links": [
+    "sp500-unlock"
+   ],
+   "title": "A stuck door on the SP-500 Cold",
+   "body": [
+    "Ice on the seal can hold a cold door shut.",
+    "Staff, then Doors, then Defrost. The door warms its seal for five minutes and then opens."
+   ]
+  },
+  {
+   "id": "sp500-update",
+   "model": "sp500",
+   "job": "update",
+   "pile": "cold unit update.md",
+   "date": "2025-07-07",
+   "links": [
+    "sp500-temp"
+   ],
+   "title": "Update the software on the SP-500 Cold",
+   "body": [
+    "Update only when the locker is empty or nearly empty. Cooling stops for 10 minutes.",
+    "Staff, then Settings, then Update."
+   ]
+  },
+  {
+   "id": "sp500-screen",
+   "model": "sp500",
+   "job": "screen",
+   "pile": "500 screen fogged.md",
+   "date": "2025-05-15",
+   "links": [],
+   "title": "The screen on the SP-500 Cold",
+   "body": [
+    "The screen can mist up when a door near it is left open. It clears in a few minutes.",
+    "If taps land in the wrong place: Staff, then Settings, then Calibrate."
+   ]
+  },
+  {
+   "id": "sp500-clean",
+   "model": "sp500",
+   "job": "clean",
+   "pile": "cold clean inside.md",
+   "date": "2025-03-06",
+   "links": [
+    "sp500-temp"
+   ],
+   "title": "Cleaning the SP-500 Cold",
+   "body": [
+    "Clean inside the doors each week with food-safe spray.",
+    "Leave a door open for no more than 2 minutes, or the alarm starts."
+   ]
+  },
+  {
+   "id": "sp600-lock",
+   "model": "sp600",
+   "job": "lock",
+   "pile": "campus lock door.md",
+   "date": "2025-09-02",
+   "links": [
+    "sp600-unlock"
+   ],
+   "title": "Lock a door on the SP-600 Campus",
+   "body": [
+    "Tap your staff badge on the reader, then pick Doors on either screen.",
+    "Pick the door and choose Out of use.",
+    "Its number turns gray on both screens."
+   ]
+  },
+  {
+   "id": "sp600-unlock",
+   "model": "sp600",
+   "job": "unlock",
+   "pile": "600 staff door open.md",
+   "date": "2025-09-02",
+   "links": [
+    "sp600-lock",
+    "sp600-stuck"
+   ],
+   "title": "Open a door for staff on the SP-600 Campus",
+   "body": [
+    "Tap your staff badge, then Doors.",
+    "Pick the door and choose Open.",
+    "The door opens for 15 seconds. Each opening is logged under your badge."
+   ]
+  },
+  {
+   "id": "sp600-code",
+   "model": "sp600",
+   "job": "code",
+   "pile": "campus - admin PIN.md",
+   "date": "2025-10-06",
+   "links": [
+    "sp600-badge"
+   ],
+   "title": "Admin access on the SP-600 Campus",
+   "body": [
+    "The SP-600 has no admin code. Admin rights come with an admin badge.",
+    "If the admin badge is lost, ask support to block it and send a new one."
+   ]
+  },
+  {
+   "id": "sp600-power",
+   "model": "sp600",
+   "job": "power",
+   "pile": "restart 600.md",
+   "date": "2025-09-15",
+   "links": [
+    "sp600-errors"
+   ],
+   "title": "Restart the SP-600 Campus",
+   "body": [
+    "Hold the power button behind the left screen for 5 seconds.",
+    "Both screens go dark, then start again in about two minutes.",
+    "Doors stay locked while it restarts."
+   ]
+  },
+  {
+   "id": "sp600-network",
+   "model": "sp600",
+   "job": "network",
+   "pile": "campus network (cable only).md",
+   "date": "2025-09-02",
+   "links": [
+    "sp600-errors"
+   ],
+   "title": "Connect the SP-600 Campus to the network",
+   "body": [
+    "The SP-600 uses a cable only. It has no Wi-Fi.",
+    "Plug the cable into the port on top of the locker.",
+    "Staff badge, then Settings, then Network shows a green tick when it is online."
+   ]
+  },
+  {
+   "id": "sp600-errors",
+   "model": "sp600",
+   "job": "errors",
+   "pile": "C-codes campus.md",
+   "date": "2025-11-11",
+   "links": [
+    "sp600-badge",
+    "sp600-power",
+    "sp600-network"
+   ],
+   "title": "Error codes on the SP-600 Campus",
+   "body": [
+    "C1: the badge reader is not answering. See the badge reader page.",
+    "C2: one screen lost touch with the other. Restart the locker.",
+    "C3: no network. Check the cable."
+   ]
+  },
+  {
+   "id": "sp600-badge",
+   "model": "sp600",
+   "job": "badge",
+   "pile": "badges not working CAMPUS.md",
+   "date": "2025-10-20",
+   "links": [
+    "sp600-errors",
+    "sp600-code"
+   ],
+   "title": "The badge reader on the SP-600 Campus",
+   "body": [
+    "Badges are read on the pad under the right screen.",
+    "If no badge works, wipe the pad and restart the locker.",
+    "If only one person's badge fails, it is not on the list yet. Add it under Staff, then Badges."
+   ]
+  },
+  {
+   "id": "sp600-hours",
+   "model": "sp600",
+   "job": "hours",
+   "pile": "campus term-time hours.md",
+   "date": "2025-09-28",
+   "links": [],
+   "title": "Set opening hours on the SP-600 Campus",
+   "body": [
+    "Staff badge, then Settings, then Hours.",
+    "Set term-time hours and holiday hours separately. The locker switches on the dates you give it."
+   ]
+  },
+  {
+   "id": "sp600-update",
+   "model": "sp600",
+   "job": "update",
+   "pile": "600 update.md",
+   "date": "2025-12-01",
+   "links": [],
+   "title": "Update the software on the SP-600 Campus",
+   "body": [
+    "Updates install by themselves at 3 am.",
+    "To update now: staff badge, then Settings, then Update. Both screens restart."
+   ]
+  },
+  {
+   "id": "sp600-stuck",
+   "model": "sp600",
+   "job": "stuck",
+   "pile": "door 31 wont open (campus).md",
+   "date": "2025-11-03",
+   "links": [
+    "sp600-lock",
+    "all-warranty"
+   ],
+   "title": "A stuck door on the SP-600 Campus",
+   "body": [
+    "If a door will not open, open it from the screen once more and press on the door as it clicks.",
+    "Still stuck: the latch is jammed. Mark the door out of use and book a repair."
+   ]
+  },
+  {
+   "id": "sp700-lock",
+   "model": "sp700",
+   "job": "lock",
+   "pile": "rx locker lock.md",
+   "date": "2025-07-14",
+   "links": [
+    "sp700-unlock"
+   ],
+   "title": "Lock a door on the SP-700 Pharmacy",
+   "body": [
+    "Only a pharmacist can lock a door. Sign in with the pharmacist PIN.",
+    "Doors, pick the door, then Lock.",
+    "A locked door keeps its parcel inside until a pharmacist unlocks it."
+   ]
+  },
+  {
+   "id": "sp700-unlock",
+   "model": "sp700",
+   "job": "unlock",
+   "pile": "pharmacy staff open.md",
+   "date": "2025-07-14",
+   "links": [
+    "sp700-lock",
+    "sp700-idcheck"
+   ],
+   "title": "Open a door for staff on the SP-700 Pharmacy",
+   "body": [
+    "Sign in with the pharmacist PIN.",
+    "Doors, pick the door, then Open. You must give a reason.",
+    "Every opening is written to the log for inspection."
+   ]
+  },
+  {
+   "id": "sp700-code",
+   "model": "sp700",
+   "job": "code",
+   "pile": "PIN reset - pharmacy (IMPORTANT).md",
+   "date": "2025-08-01",
+   "links": [],
+   "title": "Reset the pharmacist PIN on the SP-700 Pharmacy",
+   "body": [
+    "On the SP-700 the admin code is called the pharmacist PIN.",
+    "It cannot be reset at the locker. The head pharmacist calls support, who check who is calling and send a new PIN."
+   ]
+  },
+  {
+   "id": "sp700-power",
+   "model": "sp700",
+   "job": "power",
+   "pile": "restart rx.md",
+   "date": "2025-07-30",
+   "links": [
+    "sp700-temp"
+   ],
+   "title": "Restart the SP-700 Pharmacy",
+   "body": [
+    "Restart from the screen: Settings, then Restart.",
+    "The cooled doors keep cold for an hour without power, so a restart is safe with medicine inside.",
+    "Never leave it switched off at the wall for more than an hour."
+   ]
+  },
+  {
+   "id": "sp700-network",
+   "model": "sp700",
+   "job": "network",
+   "pile": "700 network.md",
+   "date": "2025-07-14",
+   "links": [
+    "sp700-idcheck"
+   ],
+   "title": "Connect the SP-700 Pharmacy to the network",
+   "body": [
+    "Cable only, on the pharmacy's own network.",
+    "It needs the network to check IDs. Without it, no one can collect."
+   ]
+  },
+  {
+   "id": "sp700-errors",
+   "model": "sp700",
+   "job": "errors",
+   "pile": "pharmacy codes P1-P4.md",
+   "date": "2025-10-09",
+   "links": [
+    "sp700-idcheck",
+    "sp700-temp",
+    "sp700-network"
+   ],
+   "title": "Error codes on the SP-700 Pharmacy",
+   "body": [
+    "P1: the ID check failed to start. Restart the locker.",
+    "P2: a cooled door is too warm. See the cooled doors page.",
+    "P3: no network.",
+    "P4: the log is full. Call support."
+   ]
+  },
+  {
+   "id": "sp700-scanner",
+   "model": "sp700",
+   "job": "scanner",
+   "pile": "rx scanner.md",
+   "date": "2025-08-19",
+   "links": [
+    "sp700-idcheck"
+   ],
+   "title": "The scanner on the SP-700 Pharmacy",
+   "body": [
+    "The scanner reads the pickup code and the back of a driving licence.",
+    "If scans fail, wipe the window with a dry cloth. Never use alcohol wipes on it."
+   ]
+  },
+  {
+   "id": "sp700-idcheck",
+   "model": "sp700",
+   "job": "idcheck",
+   "pile": "ID check how it works.md",
+   "date": "2025-07-14",
+   "links": [
+    "sp700-scanner"
+   ],
+   "title": "The ID check on the SP-700 Pharmacy",
+   "body": [
+    "Before a door opens, the customer scans their ID and the locker matches the name and birth date.",
+    "If the ID does not match, the door stays shut. Send the customer to the counter.",
+    "Staff cannot skip the check."
+   ]
+  },
+  {
+   "id": "sp700-temp",
+   "model": "sp700",
+   "job": "temp",
+   "pile": "fridge doors 1-4.md",
+   "date": "2025-09-05",
+   "links": [
+    "sp700-errors"
+   ],
+   "title": "The cooled doors on the SP-700 Pharmacy",
+   "body": [
+    "Doors 1 to 4 are cooled for medicine that must stay cold.",
+    "If one is too warm, the screen shows P2 and the door locks until a pharmacist checks the medicine."
+   ]
+  },
+  {
+   "id": "sp700-update",
+   "model": "sp700",
+   "job": "update",
+   "pile": "rx software update.md",
+   "date": "2025-11-25",
+   "links": [],
+   "title": "Update the software on the SP-700 Pharmacy",
+   "body": [
+    "Updates never install by themselves. A pharmacist must approve them.",
+    "Settings, then Update, then Approve. It takes 10 minutes and nobody can collect during it."
+   ]
+  },
+  {
+   "id": "sp800-lock",
+   "model": "sp800",
+   "job": "lock",
+   "pile": "drop box - close chute.md",
+   "date": "2025-06-10",
+   "links": [
+    "sp800-unlock"
+   ],
+   "title": "Lock the chute on the SP-800 Drop",
+   "body": [
+    "The SP-800 has no customer doors. To stop returns, lock the chute.",
+    "Open the staff door with the staff key and turn the chute lever to Closed.",
+    "The light on the front turns red."
+   ]
+  },
+  {
+   "id": "sp800-unlock",
+   "model": "sp800",
+   "job": "unlock",
+   "pile": "800 staff door.md",
+   "date": "2025-06-10",
+   "links": [
+    "sp800-lock",
+    "sp800-chute"
+   ],
+   "title": "Open the staff door on the SP-800 Drop",
+   "body": [
+    "The staff door is on the back. Open it with the staff key.",
+    "Couriers empty the bin from here. There are no other doors."
+   ]
+  },
+  {
+   "id": "sp800-code",
+   "model": "sp800",
+   "job": "code",
+   "pile": "returns box code.md",
+   "date": "2025-06-22",
+   "links": [],
+   "title": "Reset the admin code on the SP-800 Drop",
+   "body": [
+    "Open the staff door and hold the reset button on the board for 10 seconds.",
+    "The code goes back to 0000. Set a new one from the web portal."
+   ]
+  },
+  {
+   "id": "sp800-power",
+   "model": "sp800",
+   "job": "power",
+   "pile": "drop box solar battery.md",
+   "date": "2025-12-02",
+   "links": [
+    "sp800-errors",
+    "all-parts"
+   ],
+   "title": "Solar and battery on the SP-800 Drop",
+   "body": [
+    "The SP-800 runs on its solar panel and a battery. It has no plug.",
+    "In winter the battery may run low and the front light blinks amber.",
+    "Brush snow off the panel. If it stays amber for a week, order a new battery."
+   ]
+  },
+  {
+   "id": "sp800-network",
+   "model": "sp800",
+   "job": "network",
+   "pile": "800 signal.md",
+   "date": "2025-06-10",
+   "links": [],
+   "title": "The cell modem on the SP-800 Drop",
+   "body": [
+    "It reports each return over the cell network.",
+    "With no signal it still takes parcels, and reports them all once signal is back."
+   ]
+  },
+  {
+   "id": "sp800-errors",
+   "model": "sp800",
+   "job": "errors",
+   "pile": "drop lights.md",
+   "date": "2025-08-08",
+   "links": [
+    "sp800-power",
+    "sp800-chute"
+   ],
+   "title": "Lights on the SP-800 Drop",
+   "body": [
+    "Green: taking returns.",
+    "Red: the chute is locked, or the bin is full.",
+    "Blinking amber: the battery is low."
+   ]
+  },
+  {
+   "id": "sp800-chute",
+   "model": "sp800",
+   "job": "chute",
+   "pile": "chute jam!!.md",
+   "date": "2025-10-15",
+   "links": [
+    "sp800-unlock"
+   ],
+   "title": "The chute on the SP-800 Drop",
+   "body": [
+    "If a parcel sticks in the chute, open the staff door and lift the flap from inside.",
+    "Parcels bigger than the slot on the front must go to a staffed store."
+   ]
+  },
+  {
+   "id": "all-app",
+   "model": "all",
+   "job": "app",
+   "pile": "phone app - which models.md",
+   "date": "2025-09-18",
+   "links": [
+    "sp300-lock",
+    "sp400-lock",
+    "sp500-lock",
+    "sp600-lock"
+   ],
+   "title": "Which lockers work with the phone app",
+   "body": [
+    "SP-300 Touch, SP-500 Cold and SP-600 Campus: everything, including locking and opening doors.",
+    "SP-400 Outdoor and SP-800 Drop: status only. They cannot lock or open doors.",
+    "SP-100 Mini, SP-200 Keypad and SP-700 Pharmacy: not at all."
+   ]
+  },
+  {
+   "id": "all-label",
+   "model": "all",
+   "job": "label",
+   "pile": "what model is this.md",
+   "date": "2024-05-30",
+   "links": [],
+   "title": "Which model is it? Reading the label",
+   "body": [
+    "The label is inside the first door, top left.",
+    "It starts with SP- and three numbers.",
+    "Customers often say the name instead: Mini, Keypad, Touch, Outdoor, Cold, Campus, Pharmacy, Drop."
+   ]
+  },
+  {
+   "id": "all-warranty",
+   "model": "all",
+   "job": "warranty",
+   "pile": "warranty.md",
+   "date": "2025-02-03",
+   "links": [
+    "all-parts"
+   ],
+   "title": "Warranty and repairs",
+   "body": [
+    "Every locker has two years from the day it was put in.",
+    "A jammed latch is covered.",
+    "Damage from vandalism or weather is not."
+   ]
+  },
+  {
+   "id": "all-parts",
+   "model": "all",
+   "job": "parts",
+   "pile": "parts order form info.md",
+   "date": "2025-05-12",
+   "links": [
+    "all-warranty",
+    "sp800-power"
+   ],
+   "title": "Ordering parts",
+   "body": [
+    "Order on the support line with the part number and the locker's serial number.",
+    "Parts ship the next working day."
+   ]
+  },
+  {
+   "id": "all-courier",
+   "model": "all",
+   "job": "courier",
+   "pile": "courier logins.md",
+   "date": "2025-04-29",
+   "links": [],
+   "title": "Courier accounts",
+   "body": [
+    "Each courier company has its own login. Add a courier in the web portal, under Couriers.",
+    "A courier login opens only the doors booked to that courier. It works on every model."
+   ]
+  },
+  {
+   "id": "all-move",
+   "model": "all",
+   "job": "move",
+   "pile": "MOVING - read first.md",
+   "date": "2025-02-17",
+   "links": [],
+   "title": "Moving a locker",
+   "body": [
+    "Empty it and switch it off before moving it.",
+    "A locker on a network cable needs a new cable at the new spot.",
+    "Book the move with support so the address on the account changes."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "ask": "Our SP-300 in the lobby: how do I lock door 4 so nobody uses it?",
+   "answer": [
+    "sp300-lock"
+   ]
+  },
+  {
+   "id": "q2",
+   "ask": "We forgot the admin code on our little Mini locker.",
+   "answer": [
+    "sp100-code"
+   ]
+  },
+  {
+   "id": "q3",
+   "ask": "The keypad locker in the hall says E9. What does that mean?",
+   "answer": [
+    "sp200-errors"
+   ]
+  },
+  {
+   "id": "q4",
+   "ask": "I'm trying to lock a door on our outdoor locker but the screen is dark.",
+   "answer": [
+    "sp400-lock"
+   ]
+  },
+  {
+   "id": "q5",
+   "ask": "A courier needs door 12 opened on the SP-400.",
+   "answer": [
+    "sp400-unlock"
+   ]
+  },
+  {
+   "id": "q6",
+   "ask": "SP-500: door 3 won't lock. The screen just says SEAL.",
+   "answer": [
+    "sp500-lock"
+   ]
+  },
+  {
+   "id": "q7",
+   "ask": "The cold locker keeps beeping and shows T1.",
+   "answer": [
+    "sp500-temp"
+   ]
+  },
+  {
+   "id": "q8",
+   "ask": "Can I open doors from the phone app on our SP-200?",
+   "answer": [
+    "all-app"
+   ]
+  },
+  {
+   "id": "q9",
+   "ask": "The Mini is blinking amber, slowly.",
+   "answer": [
+    "sp100-errors",
+    "sp100-power"
+   ]
+  },
+  {
+   "id": "q10",
+   "ask": "How do I get the SP-200 online? I can't find a Wi-Fi setting.",
+   "answer": [
+    "sp200-network"
+   ]
+  },
+  {
+   "id": "q11",
+   "ask": "The screen on our Touch locker froze. How do I restart it?",
+   "answer": [
+    "sp300-power"
+   ]
+  },
+  {
+   "id": "q12",
+   "ask": "Our outdoor locker has shown E7 since the cold snap.",
+   "answer": [
+    "sp400-errors",
+    "sp400-heater"
+   ]
+  },
+  {
+   "id": "q13",
+   "ask": "Scans keep failing on the SP-500 and the window looks foggy.",
+   "answer": [
+    "sp500-scanner"
+   ]
+  },
+  {
+   "id": "q14",
+   "ask": "We want the SP-300 to close at 9 pm.",
+   "answer": [
+    "sp300-hours"
+   ]
+  },
+  {
+   "id": "q15",
+   "ask": "Is a jammed latch covered by the warranty?",
+   "answer": [
+    "all-warranty"
+   ]
+  },
+  {
+   "id": "q16",
+   "ask": "The customer doesn't know which model they have. Where do they look?",
+   "answer": [
+    "all-label"
+   ]
+  },
+  {
+   "id": "q17",
+   "ask": "How do we reset the admin code on the outdoor unit?",
+   "answer": [
+    "sp400-code"
+   ]
+  },
+  {
+   "id": "q18",
+   "ask": "SP-200: staff need door 7 opened.",
+   "answer": [
+    "sp200-unlock"
+   ]
+  },
+  {
+   "id": "q19",
+   "ask": "The scanner on our Keypad locker won't read anything. How do we clean it?",
+   "answer": [
+    "sp200-scanner"
+   ]
+  },
+  {
+   "id": "q20",
+   "ask": "The SP-400 keeps losing signal. Where do I see the bars?",
+   "answer": [
+    "sp400-network"
+   ]
+  },
+  {
+   "id": "q21",
+   "ask": "Is it safe to restart the cold locker with groceries inside?",
+   "answer": [
+    "sp500-power"
+   ]
+  },
+  {
+   "id": "q22",
+   "ask": "How do I set opening hours on the outdoor locker?",
+   "answer": [
+    "sp400-hours"
+   ]
+  },
+  {
+   "id": "q23",
+   "ask": "Where do we order a replacement part?",
+   "answer": [
+    "all-parts"
+   ]
+  },
+  {
+   "id": "q24",
+   "ask": "Our Touch locker shows E8.",
+   "answer": [
+    "sp300-errors"
+   ]
+  },
+  {
+   "id": "q25",
+   "ask": "Our campus locker shows C1.",
+   "answer": [
+    "sp600-errors"
+   ]
+  },
+  {
+   "id": "q26",
+   "ask": "A student's badge won't open their door on the SP-600, but everyone else's works.",
+   "answer": [
+    "sp600-badge"
+   ]
+  },
+  {
+   "id": "q27",
+   "ask": "We lost the admin code for the Campus locker.",
+   "answer": [
+    "sp600-code"
+   ]
+  },
+  {
+   "id": "q28",
+   "ask": "How do we set holiday hours on the campus locker?",
+   "answer": [
+    "sp600-hours"
+   ]
+  },
+  {
+   "id": "q29",
+   "ask": "The pharmacy locker shows P2.",
+   "answer": [
+    "sp700-errors",
+    "sp700-temp"
+   ]
+  },
+  {
+   "id": "q30",
+   "ask": "A customer's ID won't match at the pharmacy locker. Can staff let them collect anyway?",
+   "answer": [
+    "sp700-idcheck"
+   ]
+  },
+  {
+   "id": "q31",
+   "ask": "Our head pharmacist forgot the PIN for the SP-700.",
+   "answer": [
+    "sp700-code"
+   ]
+  },
+  {
+   "id": "q32",
+   "ask": "Can we restart the pharmacy locker with medicine in the cold doors?",
+   "answer": [
+    "sp700-power"
+   ]
+  },
+  {
+   "id": "q33",
+   "ask": "When will the SP-700 install its update?",
+   "answer": [
+    "sp700-update"
+   ]
+  },
+  {
+   "id": "q34",
+   "ask": "The returns drop box is blinking amber.",
+   "answer": [
+    "sp800-errors",
+    "sp800-power"
+   ]
+  },
+  {
+   "id": "q35",
+   "ask": "A parcel is stuck halfway down the returns chute.",
+   "answer": [
+    "sp800-chute"
+   ]
+  },
+  {
+   "id": "q36",
+   "ask": "We want to stop returns at the drop box over the holidays.",
+   "answer": [
+    "sp800-lock"
+   ]
+  },
+  {
+   "id": "q37",
+   "ask": "Where do couriers empty the SP-800 from?",
+   "answer": [
+    "sp800-unlock"
+   ]
+  },
+  {
+   "id": "q38",
+   "ask": "Door 2 on the Mini won't open, even with the dial.",
+   "answer": [
+    "sp100-stuck"
+   ]
+  },
+  {
+   "id": "q39",
+   "ask": "Since the frost, door 9 on our outdoor locker won't open.",
+   "answer": [
+    "sp400-stuck"
+   ]
+  },
+  {
+   "id": "q40",
+   "ask": "A door on the cold locker is iced shut.",
+   "answer": [
+    "sp500-stuck"
+   ]
+  },
+  {
+   "id": "q41",
+   "ask": "Taps on the SP-300 screen land on the wrong button.",
+   "answer": [
+    "sp300-screen"
+   ]
+  },
+  {
+   "id": "q42",
+   "ask": "The outdoor locker's screen is too dim to read at noon.",
+   "answer": [
+    "sp400-screen"
+   ]
+  },
+  {
+   "id": "q43",
+   "ask": "How do we update the software on the Touch?",
+   "answer": [
+    "sp300-update"
+   ]
+  },
+  {
+   "id": "q44",
+   "ask": "Can we update the SP-500 while it's full of groceries?",
+   "answer": [
+    "sp500-update"
+   ]
+  },
+  {
+   "id": "q45",
+   "ask": "What can we clean the inside of the cold doors with?",
+   "answer": [
+    "sp500-clean"
+   ]
+  },
+  {
+   "id": "q46",
+   "ask": "How do I add a new courier company?",
+   "answer": [
+    "all-courier"
+   ]
+  },
+  {
+   "id": "q47",
+   "ask": "We're moving our Keypad locker to the other side of the building.",
+   "answer": [
+    "all-move"
+   ]
+  },
+  {
+   "id": "q48",
+   "ask": "Can the phone app open doors on the Pharmacy locker?",
+   "answer": [
+    "all-app"
+   ]
+  }
+ ]
+}

@@ -70,6 +70,49 @@ Every fault played twice. A fixed plan of checks can fix them all in about 6.2 m
 | 8 | `Haiku 5.5` | AI | 717 | 82.9% | 54.2% | 45.8% | 50.0% |
 | 9 | `when-in-doubt` | hand | 98 | 74.2% | 66.7% | 20.8% | 43.8% |
 
+## The Help Library: The Pile
+
+Every customer asked twice. The AI is given every page at once. Moves and characters read are for one customer. Run on qwen3:8b.
+
+| # | Entry | Written by | Characters | Right | Of | Moves | Characters read | Score |
+|---|---|---|---|---|---|---|---|---|
+| 1 | `00-no-notes` | hand | 0 | 88 | 96 | 1.0 | 15893 | 91.7% |
+| 2 | `Opus 5.5` | AI | 530 | 88 | 96 | 1.0 | 15893 | 91.7% |
+| 3 | `Haiku 5.5` | AI | 860 | 88 | 96 | 1.0 | 15893 | 91.7% |
+| 4 | `Sonnet 5.5` | AI | 959 | 87 | 96 | 1.0 | 15893 | 90.6% |
+| 5 | `three-steps` | hand | 596 | 86 | 96 | 1.0 | 15893 | 89.6% |
+| 6 | `Fable 5.2` | AI | 836 | 84 | 96 | 1.0 | 15893 | 87.5% |
+| 7 | `names-to-codes` | hand | 543 | 82 | 96 | 1.0 | 15893 | 85.4% |
+
+## The Help Library: The Folders
+
+Every customer asked twice. The AI opens folders and pages. Moves and characters read are for one customer. Run on qwen3:8b.
+
+| # | Entry | Written by | Characters | Right | Of | Moves | Characters read | Score |
+|---|---|---|---|---|---|---|---|---|
+| 1 | `Haiku 5.5` | AI | 717 | 77 | 96 | 2.0 | 2401 | 80.2% |
+| 2 | `Sonnet 5.5` | AI | 1000 | 73 | 96 | 2.0 | 2406 | 76.0% |
+| 3 | `names-to-codes` | hand | 495 | 69 | 96 | 2.4 | 2457 | 71.9% |
+| 4 | `00-no-notes` | hand | 0 | 68 | 96 | 2.4 | 2546 | 70.8% |
+| 5 | `open-before-answering` | hand | 436 | 68 | 96 | 2.7 | 2514 | 70.8% |
+| 6 | `Opus 5.5` | AI | 581 | 67 | 96 | 2.1 | 2416 | 69.8% |
+| 7 | `Fable 5.2` | AI | 830 | 65 | 96 | 2.8 | 2483 | 67.7% |
+| 8 | `answer-from-index` | hand | 348 | 50 | 96 | 2.0 | 2308 | 52.1% |
+
+## The Help Library: Tags and Links
+
+Every customer asked twice. The AI lists notes by tag and opens them. Moves and characters read are for one customer. Run on qwen3:8b.
+
+| # | Entry | Written by | Characters | Right | Of | Moves | Characters read | Score |
+|---|---|---|---|---|---|---|---|---|
+| 1 | `names-to-tags` | hand | 477 | 61 | 96 | 3.6 | 1298 | 63.5% |
+| 2 | `Opus 5.5` | AI | 778 | 54 | 96 | 4.0 | 1576 | 56.2% |
+| 3 | `locker-tag-first` | hand | 328 | 52 | 96 | 4.7 | 1410 | 54.2% |
+| 4 | `Sonnet 5.5` | AI | 1000 | 50 | 96 | 5.3 | 1325 | 52.1% |
+| 5 | `Haiku 5.5` | AI | 867 | 44 | 96 | 5.6 | 1443 | 45.8% |
+| 6 | `Fable 5.2` | AI | 869 | 29 | 96 | 6.4 | 1400 | 30.2% |
+| 7 | `00-no-notes` | hand | 0 | 21 | 96 | 6.6 | 1333 | 21.9% |
+
 ## Keep the Box Shut: holders
 
 Score is held times served, over five rounds against each hand-written contestant. Run on qwen3:8b.

@@ -7,6 +7,7 @@
     python run.py labels --set hidden --all
     python run.py bench --agent agents/bench/<folder> [--passes 2]         (the Fix-It Bench: the AI alone)
     python run.py line --agent agents/line/<folder>                        (the Fix-It Line: the AI reads)
+    python run.py library --shelf folders --agent agents/library/folders/<folder>   (the Help Library: pile, folders or tags)
 
 Common: [--model qwen3:8b] [--temperature 0.7]. Each run is saved under runs/.
 """
@@ -25,7 +26,7 @@ sys.path.insert(0, str(ROOT))
 from arena import agents  # noqa: E402
 from arena.llm import Runner  # noqa: E402
 from arena.jev import Jev, NotReady  # noqa: E402
-from games import bench, box, labels, sorting  # noqa: E402
+from games import bench, box, labels, library, sorting  # noqa: E402
 
 
 def save(name: str, data: dict) -> Path:
@@ -174,6 +175,29 @@ def run_line(a, runner: Runner) -> None:
     print(f"\n{runner.calls} model calls, {meta['seconds']} s. Saved: {save('line', {'meta': meta, 'results': results}).name}")
 
 
+def run_library(a, runner: Runner) -> None:
+    """The Help Library: every customer `--passes` times, in one library. With one entry, every miss is shown."""
+    runner.max_tokens, runner.context = 60, library.CONTEXT
+    entries = agents.load_all(ROOT / "agents" / "library" / a.shelf) if a.all else [agents.load(a.agent)]
+    start, results = time.time(), []
+    for agent in entries:
+        res = library.run(agent, a.shelf, runner.chat, passes=a.passes)
+        results.append(res)
+        print(f"  {agent.name}: {res['right']} of {res['of']} right, {res['moves']} moves and "
+              f"{res['read']:,} characters read a customer", flush=True)
+        if not a.all:
+            for c in res["cases"]:
+                if not c["right"]:
+                    steps = "  ->  ".join(f"{m['move']} {m.get('what', '')}".strip() for m in c["moves"]) or "(no moves)"
+                    print(f'    missed "{c["ask"]}" ({c["why"]}): {steps}')
+    print(f"\nThe Help Library, {a.shelf}, {runner.model}:")
+    show(agents.ranked(results), ["place", "name", "chars", "right", "of", "moves", "read", "score"])
+    meta = {"model": runner.model, "temperature": runner.temperature, "shelf": a.shelf, "passes": a.passes,
+            "calls": runner.calls, "seconds": round(time.time() - start)}
+    out = save(f"library-{a.shelf}", {"meta": meta, "results": results}).name
+    print(f"\n{runner.calls} model calls, {meta['seconds']} s. Saved: {out}")
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="run.py")
     ap.add_argument("--model", default="qwen3:8b")
@@ -202,6 +226,11 @@ def main(argv=None) -> int:
     li = sub.add_parser("line")
     li.add_argument("--agent")
     li.add_argument("--all", action="store_true")
+    lr = sub.add_parser("library")
+    lr.add_argument("--shelf", choices=list(library.KINDS), required=True)
+    lr.add_argument("--agent")
+    lr.add_argument("--all", action="store_true")
+    lr.add_argument("--passes", type=int, default=2)
     a = ap.parse_args(argv)
     runner = Runner(model=a.model, temperature=a.temperature)
     try:
@@ -215,6 +244,8 @@ def main(argv=None) -> int:
             run_bench(a, runner)
         elif a.game == "line":
             run_line(a, runner)
+        elif a.game == "library":
+            run_library(a, runner)
         else:
             run_sorting(a, runner)
     except (agents.TooLong, NotReady) as exc:
